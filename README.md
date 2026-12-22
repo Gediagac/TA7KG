@@ -3,8 +3,8 @@
 **Hazırlayan:** Kerem Gediağaç (TA7KG) · Öğrenci no: 251401001  
 Recep Tayyip Erdoğan Üniversitesi, Bilgisayar Mühendisliği
 
-- **Canlı site:** https://gediagac.github.io/ta7kg_amator_telsizcilik/  <!-- TODO: GitHub Pages açılınca kontrol et -->
-- **GitHub deposu:** https://github.com/Gediagac/ta7kg_amator_telsizcilik
+- **Canlı site:** https://gediagac.github.io/TA7KG/  <!-- TODO: GitHub Pages açılınca kontrol et -->
+- **GitHub deposu:** https://github.com/Gediagac/TA7KG
 
 CEN303 Web Mobil Programlama final projesi. HTML, CSS ve JavaScript ile yazıldı; tek dış kütüphane, Projelerim sayfasındaki harita için kullanılan Leaflet.
 
