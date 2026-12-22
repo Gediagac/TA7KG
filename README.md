@@ -64,7 +64,6 @@ HRDLog kayıt defteri ziyaretçilere kapalı ve başka sitelerin veriyi okuması
 2. Dosyayı `data/TA7IHZ.adi` adıyla kaydet.
 3. `js/qso.js` dosyayı okur, en yeni 10 QSO'yu listeler (çağrı, bant, mod, tarih ve UTC saat). Dosya yoksa "QSO kaydı henüz eklenmedi." yazar.
 
-Not: Dosya GitHub'da herkese açık olur; dışa aktarırken isim, adres gibi ek alanları çıkarmak iyi olur.
 
 ## Karagöl Rölesi kaynakları
 
@@ -101,5 +100,4 @@ Tema tercihi localStorage'da saklanır.
 
 ## Yapay Zekâ Kullanımı
 
-Başlangıç iskeleti Claude (Anthropic) ile oluşturuldu. Sonraki aşamada da Claude ile ana sayfanın tasarım ve erişilebilirlik düzeltmeleri, sağ sütun (bant durumu, QSO listesi), Projelerim sayfası ve Karagöl haritası yapıldı. İçerik bilgileri (çalışmalarım, projelerim, QSO kayıtları), logo ve fotoğraflar bana aittir.
-<!-- TODO: kendin eklediklerini yaz -->
+Başlangıç iskeleti Claude ile oluşturuldu. Projelerim sayfasındaki Karagöl haritası yapıldı. Sonraki aşamada Claude ile içeriklerin yazım hataları yerleşimleri ve anomalileri düzeltildi. Sınav sistemi oluşturldu
