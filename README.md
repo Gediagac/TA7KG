@@ -96,8 +96,16 @@ Tema tercihi localStorage'da saklanır.
 
 ![Koyu temada lisans rehberi sayfası](img/ekran-goruntuleri/rehber-koyu-tema.png)
 
-<!-- TODO: telefon ekran görüntülerini ekle -->
+### Telefon görünümü
+Menü hamburger butonuna dönüşür; sağ sütun içeriğin altına iner. Haritada il adları noktaya dokununca görünür.
+
+<p>
+  <img src="img/ekran-goruntuleri/anasayfa-telefon.png" alt="Telefonda ana sayfa: hamburger menü, başlık ve Ben Kimim bölümü" width="300">
+  <img src="img/ekran-goruntuleri/projelerim-telefon.png" alt="Telefonda Karagöl kapsama haritası ve haberleşme sağlanan iller listesi" width="300">
+</p>
 
 ## Yapay Zekâ Kullanımı
 
 Başlangıç iskeleti Claude ile oluşturuldu. Projelerim sayfasındaki Karagöl haritası yapıldı. Sonraki aşamada Claude ile içeriklerin yazım hataları yerleşimleri ve anomalileri düzeltildi. Sınav sistemi oluşturldu
+
+İçerik bilgileri (hakkımdaki bilgiler, çalışmalarım, projelerim ve QSO kayıtları) bana aittir; yapay zekânın ürettiği metin ve kodları okuyup kontrol ettim.
