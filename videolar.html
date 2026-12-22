@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videolar | TA7KG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- LOGO: buraya kendi logonu ekle -->
+      TA7KG
+    </div>
+    <button id="menu-btn">☰</button>
+    <nav id="menu">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="sinav.html">Sınav Çalışma</a>
+      <a href="videolar.html">Videolar</a>
+      <a href="projelerim.html">Projelerim</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="tema-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sayfa-basligi">
+      <h1>Videolar</h1>
+      <p>TA7IHZ YouTube kanalımdaki videolar ve TC7C ekibiyle katıldığım yarışmalar.</p>
+
+      <!-- Sekme butonları: videolar.js hangi sekmeye basıldığını data-sekme'den anlar -->
+      <div class="sekmeler">
+        <button type="button" class="sekme aktif" data-sekme="kanal">Kanalım (TA7IHZ)</button>
+        <button type="button" class="sekme" data-sekme="tc7c">TC7C Contestleri</button>
+        <button type="button" class="sekme" data-sekme="qso">QSO Kayıtları</button>
+      </div>
+
+      <!-- Video kartları videolar.js ile buraya eklenir -->
+      <div id="video-listesi" class="video-listesi"></div>
+
+      <a class="btn" href="https://www.youtube.com/@ta7ihzkeremgediagac385" target="_blank" rel="noopener noreferrer">YouTube Kanalıma Git</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TA7KG · CEN303 Final Projesi</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/videolar.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projelerim | TA7KG</title>
+  <meta name="description" content="TA7KG'nin yer aldığı amatör telsiz projeleri: Karagöl Rölesi, taşınabilir cross-band sistem, LoRa/Meshtastic ile akıllı ev kontrolü ve APRS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <!-- Leaflet: Karagöl kapsama haritası için açık kaynak harita kütüphanesi -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- LOGO: buraya kendi logonu ekle -->
+      TA7KG
+    </div>
+    <button id="menu-btn" type="button" aria-label="Menüyü aç veya kapat" aria-controls="menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="sinav.html">Sınav Çalışma</a>
+      <a href="videolar.html">Videolar</a>
+      <a href="projelerim.html" aria-current="page">Projelerim</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="tema-btn" type="button" aria-label="Koyu veya açık temaya geç">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Projelerim</h1>
+      <p>Zirvedeki rölelerden cebe sığan LoRa düğümlerine kadar, yer aldığım ve üzerinde çalıştığım amatör telsiz projeleri.</p>
+    </section>
+
+    <!-- 1) KARAGÖL RÖLESİ -->
+    <article class="proje" id="karagol">
+      <div class="proje-ust">
+        <h2>Karagöl Rölesi</h2>
+        <ul class="etiketler" aria-label="Proje bilgileri">
+          <li class="etiket etiket-durum">Hizmette</li>
+          <li class="etiket">VHF / UHF röle</li>
+          <li class="etiket">Afet haberleşmesi</li>
+        </ul>
+      </div>
+
+      <p>Ordu, Giresun ve Sivas illerinin kesiştiği, 3140 metre rakımlı Karagöl Dağı zirvesinde kurulu bir röle sistemi. 2021 yazında TRAC tarafından önce 70 cm (UHF) rölesi kuruldu; kapsadığı alanın çok geniş olduğu görülünce 2022 Temmuz'unda aynı noktaya 2 m (VHF) rölesi eklendi. Zirvede ayrıca YM7KGL APRS digipeater'ı çalışıyor.</p>
+      <p>Kulübe, anten kulesi, akü, güneş paneli ve röle cihazları; Ordu, Giresun, Tokat, Trabzon ve Kars'tan gelen radyo amatörlerinin sırtında, sarp kayalıklardan zirveye taşındı. Ben de bu çalışmada yer aldım. Karagöl'ü Trabzon'a bağlayan <strong>tandem link</strong>i birlikte kurduk. Böylece Karagöl'den yapılan bir çağrı, Trabzon'daki istasyonlara da ulaşabiliyor.</p>
+      <p>Röle, olağan zamanlarda günlük QSO'lara ve bölgedeki amatör faaliyetlere hizmet ediyor. Asıl önemi ise afet anında ortaya çıkıyor: Kuzeydoğu Anadolu Fay Hattı'nın geçtiği iç bölgeleri Karadeniz sahil illerine bağlayabiliyor. Şebeke ve internet çöktüğünde bile pille ve güneşle çalışmaya devam ediyor.</p>
+
+      <h3>Kapsama haritası</h3>
+      <p class="harita-not">Turuncu nokta rölenin yaklaşık konumu, çizgiler haberleşme sağlanan iller. Kalın çizgi Trabzon tandem linki. Telefonda il adını görmek için noktaya dokun.</p>
+      <div id="karagol-harita" class="harita" role="img" aria-label="Karagöl Rölesi ve haberleşme sağladığı 13 ili gösteren harita"></div>
+
+      <h3>Haberleşme sağlanan iller</h3>
+      <ul id="il-listesi" class="il-listesi">
+        <li>Ordu</li>
+        <li>Giresun</li>
+        <li>Trabzon</li>
+        <li>Artvin</li>
+        <li>Samsun</li>
+        <li>Sinop</li>
+        <li>Amasya (Merzifon)</li>
+        <li>Tokat</li>
+        <li>Sivas</li>
+        <li>Kayseri</li>
+        <li>Malatya</li>
+        <li>Erzincan</li>
+        <li>Tunceli</li>
+      </ul>
+
+      <h3>Frekanslar</h3>
+      <div class="tablo-sar">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Bant</th>
+              <th scope="col">Röle çıkışı (dinle)</th>
+              <th scope="col">Röle girişi (konuş)</th>
+              <th scope="col">Ton (CTCSS)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>VHF (2 m)</td>
+              <td>145.600 MHz</td>
+              <td>145.000 MHz</td>
+              <td>88.5 Hz</td>
+            </tr>
+            <tr>
+              <td>UHF (70 cm)</td>
+              <td>439.250 MHz</td>
+              <td>431.650 MHz</td>
+              <td>88.5 Hz</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="kaynaklar">Kaynaklar:
+        <a href="https://trac.org.tr/tr/blog/haberler/karagol-dagina-vhf-role-kuruldu-641" target="_blank" rel="noopener noreferrer">TRAC, Karagöl Dağına VHF Röle Kuruldu (2022)</a> ·
+        <a href="https://www.cnnturk.com/yerel-haberler/ordu/kabaduz/karla-kapli-karagol-yaylasidaki-acil-afet-rolesinin-bakimi-yapildi-2003710" target="_blank" rel="noopener noreferrer">DHA, Karagöl acil afet rölesinin bakımı (2023)</a>
+      </p>
+    </article>
+
+    <!-- 2) TAŞINABİLİR CROSS-BAND SİSTEM -->
+    <article class="proje" id="cross-band">
+      <div class="proje-ust">
+        <h2>Dağcılar için Taşınabilir Cross-Band Sistem</h2>
+        <ul class="etiketler" aria-label="Proje bilgileri">
+          <li class="etiket etiket-prototip">Prototip</li>
+          <li class="etiket">Cross-band röle</li>
+          <li class="etiket">Portatif</li>
+        </ul>
+      </div>
+
+      <p>Dağcılık ve yayla faaliyetlerinde vadilerde, derin derelerde ve sırtların gerisinde telefon çekmeyen noktalar çok. Bu noktalardaki el telsizleri, düşük gücü ve kısa anteni yüzünden en yakın röleye çoğu zaman ulaşamıyor.</p>
+      <p>Çözüm olarak sırtta taşınabilen bir <strong>cross-band</strong> istasyon geliştiriyorum. Görüş alanı iyi bir tepeye ya da sırta kurulan çift bantlı bir mobil telsiz, ekipteki el telsizlerinden bir bantta (örneğin UHF) aldığı sinyali diğer bantta (VHF) daha yüksek güç ve daha iyi bir antenle bölgedeki röleye aktarıyor; röleden gelen cevabı da geri iletiyor. Böylece vadideki bir el telsizi, normalde ulaşamayacağı bir röle üzerinden yardım çağırabiliyor.</p>
+      <p>Tasarım hedefleri:</p>
+      <ul class="madde-listesi">
+        <li>Hafif akü ve güneş paneliyle sahada uzun süre çalışma</li>
+        <li>Hızlı kurulan katlanır direk ve anten</li>
+        <li>Mevzuata uygun çağrı işareti tanıtımı ve kontrol operatörü</li>
+      </ul>
+      <p>Sistem şu an prototip aşamasında; saha denemeleriyle menzil, pil süresi ve kurulum süresi üzerinde çalışıyorum.</p>
+    </article>
+
+    <!-- 3) LORA / MESHTASTIC AKILLI EV -->
+    <article class="proje" id="meshtastic">
+      <div class="proje-ust">
+        <h2>LoRa ve Meshtastic ile Telsizden Akıllı Ev Kontrolü</h2>
+        <ul class="etiketler" aria-label="Proje bilgileri">
+          <li class="etiket">LoRa</li>
+          <li class="etiket">Meshtastic</li>
+          <li class="etiket">Akıllı ev</li>
+        </ul>
+      </div>
+
+      <p>LoRa, çok düşük güçle kilometrelerce uzağa küçük veri paketleri gönderebilen bir modülasyon. Meshtastic ise LoRa cihazlarını kendi kendine örgü (mesh) ağ kuran, internetsiz mesajlaşan düğümlere dönüştüren açık kaynaklı bir proje.</p>
+      <p>Bu projede evdeki Meshtastic düğümünü ev otomasyon sistemine bağlayarak, sahadaki bir düğümden gönderilen kısa komutlarla ışık, priz ve sensörleri kontrol etmeyi; evden de durum bilgisini geri almayı hedefliyorum. İnternet ya da mobil şebeke olmadığında bile ev ile haberleşme sürüyor.</p>
+      <p>Önemli bir ayrıntı: amatör bantlarda şifreli yayın yapılamaz. Bu yüzden ev kontrolü gibi şifreleme gereken trafiği lisanssız ISM bandında (868 MHz) şifreli kanalda taşımayı, amatör bantta ise yalnızca açık metin ve çağrı işaretli denemeler yapmayı planlıyorum.</p>
+    </article>
+
+    <!-- 4) APRS -->
+    <article class="proje" id="aprs">
+      <div class="proje-ust">
+        <h2>APRS Sistemi</h2>
+        <ul class="etiketler" aria-label="Proje bilgileri">
+          <li class="etiket">APRS</li>
+          <li class="etiket">144.800 MHz</li>
+          <li class="etiket">Konum ve telemetri</li>
+        </ul>
+      </div>
+
+      <p>APRS (Automatic Packet Reporting System), istasyonların konum, hava durumu, telemetri ve kısa mesaj bilgilerini 144.800 MHz üzerinden paket olarak yayınladığı bir sistem. Paketler digipeater'lar üzerinden aktarılıyor, iGate'ler aracılığıyla internete taşınıyor ve aprs.fi gibi haritalarda canlı izlenebiliyor.</p>
+      <p>Bu çalışmada APRS istasyonu kurulumu, araç ve dağ yürüyüşlerinde konum takibi ve bölgedeki digipeater ağıyla, örneğin Karagöl'deki YM7KGL ile, uyumlu çalışma üzerine deneyim kazanıyorum. Dağda bir ekibin son bilinen konumunun haritada görünmesi, arama kurtarmada çok değerli bir bilgi.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p><strong>73 de TA7KG</strong></p>
+    <p>CEN303 Web ve Mobil Programlama final projesi, 2026</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projeler.js"></script>
+</body>
+</html>

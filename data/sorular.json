@@ -1,0 +1,4070 @@
+[
+ {
+  "id": "isletme-1",
+  "kategori": "İşletme",
+  "soru": "Greenwich'te tarih 12 Haziran 2006 Salı ve saat 23:30 iken 25 derece doğu boylamında bir yerde tarih ve saat nedir?",
+  "siklar": [
+   "12 Haziran 2006 Salı, saat 21:30",
+   "11 Haziran 2006 Salı, saat 20:30",
+   "13 Haziran 2006 Çarşamba, saat 01:10",
+   "12 Haziran 2006 Salı, saat 01:20"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-2",
+  "kategori": "İşletme",
+  "soru": "RST raporunda okunabilirlik karşı istasyona 5 olarak bildirildiğinde ne anlam ifade eder?",
+  "siklar": [
+   "Kısmen okunuyor.",
+   "Zor okunuyor",
+   "Mükemmel okunuyor",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-3",
+  "kategori": "İşletme",
+  "soru": "Herhangi bir amatör bantta dinleme yaparken karşı taraftan \"Burası TA2CP\" gibi bir çağrı duyduğunuzda bu çağrının aşağıdaki merkezlerden hangisinden yapıldığını anlarsınız?",
+  "siklar": [
+   "Ankara",
+   "Aydın",
+   "Adana",
+   "Artvin"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-4",
+  "kategori": "İşletme",
+  "soru": "Telsiz-telgraf haberleşmesinde QTR kısaltması aşağıdaki sorulardan hangisini ifade eder?",
+  "siklar": [
+   "Hangi bölgedensiniz?",
+   "Saatiniz tam olarak kaçtır?",
+   "Bana çağrı adınızı verir misiniz?",
+   "Nasıl anten kullanıyorsunuz?"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-5",
+  "kategori": "İşletme",
+  "soru": "Amatörlerin belirli zamanlarda yaptıkları yarışmaların (CONTEST) gayesi nedir?",
+  "siklar": [
+   "Amatörlerin hoşça vakit geçirmeleri",
+   "En kısa zamanda mümkün olduğu kadar çok istasyonla QSO yapmak",
+   "Amatörlerin cihazları ile ilgili bilgi alışverişi",
+   "QTH locater saptaması"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-6",
+  "kategori": "İşletme",
+  "soru": "Amatör telsiz çalışmalarında CW kısaltmasının anlamı nedir?",
+  "siklar": [
+   "Frekansın dalga boyu",
+   "Geriye dönen güç",
+   "Çıkıştaki kazanç",
+   "Devamlı dalga"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-7",
+  "kategori": "İşletme",
+  "soru": "Pile-up (yığılma) terimi radyo amatörlüğünde ne anlama gelir?",
+  "siklar": [
+   "Radyo amatörünün çıkış yaptığı yerin iyi durumda olduğu",
+   "Çağrı yapan bir amatörün o frekanstaki diğer amatörler tarafından QSO yağmuruna tutulması",
+   "Çağrıyı alan istasyonun karşı istasyona cevap vermeme durumu",
+   "Hiçbiri"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-8",
+  "kategori": "İşletme",
+  "soru": "Radyo haberleşmesi yapılırken kullanılan kısaltmalardan AR kısaltması neyi ifade eder?",
+  "siklar": [
+   "Yayın tekrarı",
+   "Yayın başlangıcı",
+   "Yayın sonu",
+   "Genel yayın"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-9",
+  "kategori": "İşletme",
+  "soru": "Radyo haberleşmesi yapılırken kullanılan kısaltmalardan CQ kısaltması ne amaçla kullanılır?",
+  "siklar": [
+   "Yakında bulunabilecek istasyonları uyarmak için",
+   "Bütün istasyonlara genel çağrı yapmak için",
+   "Yalnızca bir istasyona çağrı için",
+   "Karşıdaki istasyonla görüşmeyi tekrarlamak için"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-10",
+  "kategori": "İşletme",
+  "soru": "IARU Region-1 düzenlemesine göre aşağıdaki frekanslardan hangisinde FM modunda haberleşme yapılması hatalı olur?",
+  "siklar": [
+   "144.425 Mhz",
+   "144.010 Mhz",
+   "145.775 Mhz",
+   "145.250 Mhz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-11",
+  "kategori": "İşletme",
+  "soru": "Amatör tekrarlayıcı (Repeater / Röle) istasyonları ne amaçla kullanılır?",
+  "siklar": [
+   "İyonosferik açılımların izlenmesine olanak sağlamak amacıyla",
+   "Direkt haberleşme yapabilen istasyonların haberleşmesi için",
+   "İki ayrı frekans kullanımının haberleşmeye getirdiği esneklikten faydalanmak amacıyla",
+   "Doğrudan haberleşme sağlayamayan istasyonların haberleşmesini sağlamak amacıyla"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-12",
+  "kategori": "İşletme",
+  "soru": "Genel olarak herhangi bir frekans üzerinde göndermeye geçmeden önce hangi Q kodu kullanılır?",
+  "siklar": [
+   "QRU",
+   "QRV",
+   "QRT",
+   "QRZ"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-13",
+  "kategori": "İşletme",
+  "soru": "144.0 – 144.1 Mhz' de sınırlandırılmış bantta hangi yayın modlarına izin verilir?",
+  "siklar": [
+   "Yalnızca CW",
+   "CW ve RTTY",
+   "Yalnızca SSB",
+   "CW ve SSB"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-14",
+  "kategori": "İşletme",
+  "soru": "Bir telsiz operatörü CW modunda gönderme yaparken aşağıdakilerden hangisine dikkat etmelidir?",
+  "siklar": [
+   "Haberi kendi becerisine göre bir hızla gönderir",
+   "Uluslar arası kurala göre 18 grup üzerinden gönderir",
+   "Ortalama 12 grup üzerinden gönderir",
+   "Karşısındaki operatörün alma becerisine göre gönderir"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-15",
+  "kategori": "İşletme",
+  "soru": "QRS kodunun anlamı nedir?",
+  "siklar": [
+   "Daha yavaş gönderiniz",
+   "Daha hızlı gönderiniz",
+   "RST raporu gönderiniz",
+   "İstediğiniz şekilde gönderiniz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-16",
+  "kategori": "İşletme",
+  "soru": "Uluslararası fonetik alfabeye göre AE6JTK'nın hecelemesi ne şekilde yapılır?",
+  "siklar": [
+   "Alpha, Echo, Six, Juliet, Ticket, Kilo",
+   "Alpha, Echo, Seven, January, Tango, Kilo",
+   "Alpha, Echo, Six, Juliet, Tango, Kilo",
+   "Alpha, Echo, Six, January, Ticket, Kilo"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-17",
+  "kategori": "İşletme",
+  "soru": "Telsiz telefon haberleşmesinde uluslararası kurallara göre tehlike anında yapılan çağrı aşağıdakilerden hangisi ile başlamaktadır?",
+  "siklar": [
+   "Mayday",
+   "SOS",
+   "Help",
+   "CQ"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-18",
+  "kategori": "İşletme",
+  "soru": "Uluslararası amatör radyo haberleşmelerinde hangi uluslararası saat sistemi kullanılır?",
+  "siklar": [
+   "USC",
+   "EST",
+   "UTC",
+   "Yerel saat"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-19",
+  "kategori": "İşletme",
+  "soru": "Simplex çalışma sisteminde, aynı anda:",
+  "siklar": [
+   "Tek frekans kullanılır, haberleşme çift yönlüdür",
+   "Tek frekans kullanılır, haberleşme tek yönlüdür",
+   "Çift frekans kullanılır, haberleşme tek yönlüdür",
+   "Çift frekans kullanılır, haberleşme çift yönlüdür"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-20",
+  "kategori": "İşletme",
+  "soru": "Yaklaşık 5000 mil uzaklıkta radyo iletişimi yapmadan önce anten yönünün bulunmasında hangi harita türü kullanılmaktadır?",
+  "siklar": [
+   "Dünya haritası",
+   "Azimut haritası",
+   "Topografik harita",
+   "Merkatör haritası"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-21",
+  "kategori": "İşletme",
+  "soru": "Verici çıkış test ve kontrolleri sırasında, havada gereksiz karıştırmalara sebep olmamak için ne kullanılır?",
+  "siklar": [
+   "Rezonanslı anten",
+   "Rezonanssız anten",
+   "Suni anten (Dummy Load)",
+   "Kullanılmayan bir frekans"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-22",
+  "kategori": "İşletme",
+  "soru": "Türkiye'deki amatörlere ait QSL kartlarında yazılı bulunan \"IARU ZONE 20\" ifadesi ne anlama gelmektedir?",
+  "siklar": [
+   "Türkiye'nin üyelik sırasını",
+   "Türkiye'nin başarı sıralamasındaki yerini",
+   "Türkiye'nin bölge numarasını",
+   "Türkiye'nin üyelik kodunu"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-23",
+  "kategori": "İşletme",
+  "soru": "Telsiz telgraf haberleşmesinde QRX kısaltması aşağıdaki sorulardan hangisini anlatır?",
+  "siklar": [
+   "Göndermeye başlayabilir miyim",
+   "Mesajınız var mı",
+   "Meşgul müsünüz",
+   "Beni tekrar ne zaman arayacaksınız"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-24",
+  "kategori": "İşletme",
+  "soru": "TA2EX/3 çağrı işareti aşağıdakilerden hangisini ifade eder?",
+  "siklar": [
+   "Adalarda çalışan bir amatörün çağrı işaretini",
+   "2.Bölgeden 3.Bölgeye geçen amatör telsizcinin çağrı işaretidir",
+   "B lisansı ile A lisanslı istasyonda çalışan amatörün çağrı işaretini",
+   "Hiçbiri"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-25",
+  "kategori": "İşletme",
+  "soru": "Telsiz telgraf haberleşmesinde \"beni duyabiliyor musunuz?\" sorusu aşağıdaki kısaltmalardan hangisiyle ifade edilir?",
+  "siklar": [
+   "QSK",
+   "QRK",
+   "QBD",
+   "QSA"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-26",
+  "kategori": "İşletme",
+  "soru": "Broadcast teriminin anlamı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Tek yönlü radyo yayınıdır",
+   "Sayısal veri iletişimi ile telsiz telgraf haberleşmesidir",
+   "İki radyo istasyonunun karşılıklı konuşması ile ilgili radyo yayınıdır",
+   "İstasyon programlarının otomatik olarak yeniden gönderilmesi olayıdır"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-27",
+  "kategori": "İşletme",
+  "soru": "Radyo sinyallerinin yayılmasında kullanılan kritik açı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Belirli iyonosfer şartlarında bir radyo dalgasının dünyaya dönen en alçak açısıdır",
+   "Belirli iyonosfer şartlarında bir radyo dalgasının dünyaya dönen en yüksek açısıdır",
+   "Temas sağlanması istenen DX istasyonun pusula yönünden 180 derece ters yönüdür",
+   "Temas sağlanması istenen DX istasyonun pusula yönündeki açısıdır"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-28",
+  "kategori": "İşletme",
+  "soru": "Çağrı işaretinin başında DL olan bir istasyon hangi ülkeye aittir?",
+  "siklar": [
+   "Danimarka",
+   "Dominik",
+   "Almanya",
+   "Arjantin"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-29",
+  "kategori": "İşletme",
+  "soru": "Amatör telsiz telgraf haberleşmesi için istasyon açıldığında yapılacak ilk işlem:",
+  "siklar": [
+   "Amatör bandda hemen çağrı yapmaktır",
+   "Bir süre mors alma pratiği yaparak göndermeye geçmektir",
+   "Çalışılacak bandda kısa bir süre dinleme yaparak haberleşme koşullarının uygun olup olmadığını tespit etmek ve bandda çalışan istasyon bulunup bulunmadığına bakmaktır",
+   "Bir seri V harfi göndererek karşı istasyonun alıcısını ayarlamasını sağlamaktır"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-30",
+  "kategori": "İşletme",
+  "soru": "Bir telsiz telefon konuşmasında SEVEN ( yedi rakamı) kelimesinin hecelenmesi nasıldır?",
+  "siklar": [
+   "Sierra - Echo - Victor - Echo - November",
+   "Spain - Europa - Victor - Europa - November",
+   "Sugar - Europa - Very - Europa - November",
+   "Sierra - Echo - Very - Echo - November"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-31",
+  "kategori": "İşletme",
+  "soru": "Telsiz haberleşmesinde kullanılan kısaltmalardan biri olan CL neyi ifade eder?",
+  "siklar": [
+   "İstasyon haberleşmeye hazır",
+   "Görüşmeyi onaylıyorum",
+   "Görüşmeyi kesiyorum",
+   "İstasyonumu kapatıyorum"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-32",
+  "kategori": "İşletme",
+  "soru": "Telsiz telgraf haberleşmesinde \"istasyonunuzun tam olarak yeri neresidir\" sorusu aşağıdaki kısaltmalardan hangisi ile sorulur?",
+  "siklar": [
+   "QSB",
+   "QSO",
+   "QTH",
+   "QRO"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-33",
+  "kategori": "İşletme",
+  "soru": "RTTY kısaltması neyi ifade eder?",
+  "siklar": [
+   "Telsiz telefonu",
+   "Radyo teletype'e",
+   "Radyo televizyonu",
+   "Hiçbiri"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-34",
+  "kategori": "İşletme",
+  "soru": "QSL kartları ne için kullanılır?",
+  "siklar": [
+   "Amatörün ülkesindeki doğal güzellikleri tanıtmak için",
+   "Amatör istasyonun reklamı amacı ile",
+   "Karşı taraftaki amatöre jest için",
+   "Yapılan bir görüşme (QSO) sonunda görüşmeyi onaylamak amacı ile"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-35",
+  "kategori": "İşletme",
+  "soru": "Amatör telsizciler tarafından kullanılan telgraf kodu hangisidir?",
+  "siklar": [
+   "AMTOR telgraf kodu",
+   "BAUD",
+   "Uluslararası mors kodu",
+   "ASCII kodu"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-36",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi bir transmisyon hattı çeşididir?",
+  "siklar": [
+   "Tek telli hatlar",
+   "İki telli paralel hatlar",
+   "Koaksiyel hatlar",
+   "Hepsi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-37",
+  "kategori": "İşletme",
+  "soru": "20 m amatör bandı hangi frekans aralığındadır?",
+  "siklar": [
+   "21.300 - 21.700 Mhz",
+   "21.000 - 21.450 Mhz",
+   "14.000 - 14.350 Mhz",
+   "14.050 - 14.225 Mhz"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-38",
+  "kategori": "İşletme",
+  "soru": "Herhangi bir alıcının S metre'sinde okunan değer neyi belirler?",
+  "siklar": [
+   "VFO voltajını",
+   "Süperheterodin çalışma seviyesini",
+   "Alıcı antenine gelen sinyal seviyesini",
+   "Squelch ayarını"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-39",
+  "kategori": "İşletme",
+  "soru": "Bir elektromağnetik dalganın polarizasyonu aşağıdakilerden hangisine bağlıdır?",
+  "siklar": [
+   "Vericinin yönüne",
+   "Propagasyon yönüne",
+   "Verici anteninin toprağa göre açısına",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-40",
+  "kategori": "İşletme",
+  "soru": "İstenmeyen radyasyonların ayarlanmış bir antenden yayılma riskini minimum yapabilmek için ne yapılmalıdır?",
+  "siklar": [
+   "Yüksek SWR oranı sağlamak",
+   "Filtre veya zayıflatıcı kullanmak",
+   "Besleme kaynağı voltajını denetlemek",
+   "Çok bandlı anten kullanmak"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-41",
+  "kategori": "İşletme",
+  "soru": "435 Mhz de bir yagi anten, UHF TV antenine doğru çevrilmiştir. Bunun neticesinde TV de:",
+  "siklar": [
+   "435 Mhz de alma güçlüğü doğar",
+   "RF giriş katında aşırı yükleme olur",
+   "435 Mhz de osilasyon başlar",
+   "TV anteninin elemanları hasar görür"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-42",
+  "kategori": "İşletme",
+  "soru": "HF çalışması, yakınındaki bir TV alıcısını enterfere edebilir. Enterferensa neden olan sinyaller aşağıdakilerden hangisiyle TV ye ulaşır?",
+  "siklar": [
+   "Toprak yoluyla",
+   "Vericinin besleme kaynağı vasıtasıyla",
+   "Verici frekansının polarizasyonu yoluyla",
+   "TV anteni kablosunun ekranı ve/veya IF katı yoluyla"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-43",
+  "kategori": "İşletme",
+  "soru": "CQ Çağrısı yapılırken aşağıdakilerden hangisi uygulanır?",
+  "siklar": [
+   "Zayıf bir istasyonun çalıştığı frekansta çağrı yapmak",
+   "Daima CW kullanmak",
+   "Sadece uzak istasyonlara çağrı yapmak",
+   "Çağrıya başlamadan önce frekansın boş olup olmadığını kontrol etmek"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-44",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi rahat ve net okunabilen bir sinyal seviyesini ifade eder?",
+  "siklar": [
+   "R1",
+   "R5",
+   "S9",
+   "T9"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-45",
+  "kategori": "İşletme",
+  "soru": "Enterferans riskini azaltmak için, bir UHF TV anteni, kısa dalga verici anteninden ne kadar uzağa yerleştirilmelidir?",
+  "siklar": [
+   "Mümkün olduğunca uzağa",
+   "Mümkün olduğunca yakına",
+   "1.098 m uzaklığa",
+   "432 Mhz' in yarım dalga boyu uzağına"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-46",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TA5A gibi bir çağrı işareti duyulduğunda, bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+  "siklar": [
+   "Ankara",
+   "Adana",
+   "Mardin",
+   "Trabzon"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-47",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TA7AC gibi bir çağrı işareti duyulduğunda bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+  "siklar": [
+   "Şırnak",
+   "Erzincan",
+   "Bingöl",
+   "Denizli"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-48",
+  "kategori": "İşletme",
+  "soru": "Greenwich'te 20 Ekim saat 23:00 iken 40 derece doğu boylamında tarih ve saat kaçtır?",
+  "siklar": [
+   "20 Ekim saat 11:10",
+   "20 Ekim saat 00:40",
+   "21 Ekim saat 01:40",
+   "21 Ekim saat 11:10"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-49",
+  "kategori": "İşletme",
+  "soru": "30 derece doğu boylamında bulunan bir ülkede saat 22:00 iken 30 derece batı boylamında bulunan bir başka ülkede saat kaç olur?",
+  "siklar": [
+   "Aynı gün 14:00",
+   "Aynı gün 18:00",
+   "Ertesi gün 06:00",
+   "Ertesi gün 14:00"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-50",
+  "kategori": "İşletme",
+  "soru": "Aşağıdaki frekanslardan hangisinde SSB haberleşmesi yapılabilir?",
+  "siklar": [
+   "14010 Khz",
+   "7010 Khz",
+   "14250 Khz",
+   "21035 Khz"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-51",
+  "kategori": "İşletme",
+  "soru": "Frekansı değiştirdiğinizi belirtmek için kullanılan \"Q\" sinyali hangisidir?",
+  "siklar": [
+   "QRU",
+   "QSY",
+   "QSL",
+   "QRZ"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-52",
+  "kategori": "İşletme",
+  "soru": "Eğer başka bir istasyonla konuşuyorken bir acil durum çağrısı duymuşsanız, ne yapmalısınız?",
+  "siklar": [
+   "Frekansın kullanımda olduğunu çağrı istasyonuna söyleyiniz",
+   "Çağrı istasyonunu en yakın acil durum ağ frekansına yönlendiriniz",
+   "Çağrıyı görmezden geliniz ve konuşmanıza devam ediniz",
+   "Derhal konuşmayı bırakınız ve acil duruma cevap veriniz"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-53",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi sadece uzak mesafe istasyonlarında genel bir çağrıdır?",
+  "siklar": [
+   "CQ CQ CQ de TA2KA TA2KA TA2KA k",
+   "TA2R de TA2KA TA2KA kn",
+   "CQ DL CQ DL CQ DL de TA2KA TA2KA TA2KA k",
+   "CQ DX CQ DX CQ DX de TA2KA TA2KA TA2KA"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-54",
+  "kategori": "İşletme",
+  "soru": "\"CQ contest CQ contest this is TA2KA\" gibi bir çağrı hangi anlama gelir?",
+  "siklar": [
+   "TA2KA genel çağrı yapıyor",
+   "TA2KA test yapıyor",
+   "TA2KA yarışma istasyonlarına genel çağrı yapıyor",
+   "TA2KA deprem duyurusu yapıyor"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-55",
+  "kategori": "İşletme",
+  "soru": "TB3CTR'nin milli fonetik alfabeye göre hecelemesi ne şekilde yapılır?",
+  "siklar": [
+   "Tokat - Bolu - Üç - Çankırı - Tekirdağ - Rize",
+   "Trabzon - Bursa - Üç - Ceyhan - Trabzon - Rize",
+   "Tekirdağ - Bolu - Üç - Çankırı - Tekirdağ - Rize",
+   "Tunceli - Bursa - Üç - Ceyhan - Trabzon - Rize"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-56",
+  "kategori": "İşletme",
+  "soru": "YM2ZIP milli fonetik alfabeye göre hecelenmesi nasıl olur?",
+  "siklar": [
+   "Yalova - Manisa - İki - Zonguldak - İzmir - Pazar",
+   "Yankee - Muğla - Two - Zulu - India - Papa",
+   "Yozgat - Mardin - İki - Zonguldak - İzmir - Papa",
+   "Yalova - Muş - İki - Zonguldak - İzmir - Pazar"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-57",
+  "kategori": "İşletme",
+  "soru": "VHF bandında haberleşme için elektromanyetik dalgaların yayılımı hangi şekilde gerçekleşir?",
+  "siklar": [
+   "Yer dalgaları ile",
+   "İyonosfer yansıma ile",
+   "Direkt dalgalar ile",
+   "Troposferik yansıma ile"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-58",
+  "kategori": "İşletme",
+  "soru": "Crossband ne anlama gelir?",
+  "siklar": [
+   "Ayrı bandlarda almak ve göndermek",
+   "Aynı bandda hem CW hem de SSB çalışmak",
+   "Bandın bir tarafında alma, bir tarafında gönderme yapmak",
+   "Bandın uygun yerinde çalışmak"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-59",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi ara frekans anlamına gelir?",
+  "siklar": [
+   "TVI",
+   "BCI",
+   "RI",
+   "IF"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-60",
+  "kategori": "İşletme",
+  "soru": "VK çağrı işareti ön eki aşağıdaki ülkelerden hangisine aittir?",
+  "siklar": [
+   "İngiltere",
+   "Kanada",
+   "Japonya",
+   "Avustralya"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-61",
+  "kategori": "İşletme",
+  "soru": "Aşağıdaki çağrı işareti ön eklerinden hangisi Belçika'ya aittir?",
+  "siklar": [
+   "OH",
+   "ON",
+   "OX",
+   "EA"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-62",
+  "kategori": "İşletme",
+  "soru": "OSCAR kelimesinin uluslararası fonetik alfabeye göre hecelenmesi nasıldır?",
+  "siklar": [
+   "Oscar - Sierra - Charlie - Alpha - Radio",
+   "Oscar - Six - Charlie - Alabama - Romeo",
+   "Oscar - Sierra - Charlie - Alpha - Romeo",
+   "Otto - Sierra - Charlie - Alpha - Radio"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-63",
+  "kategori": "İşletme",
+  "soru": "SK4UZ çağrı işaretinin uluslararası fonetik alfabeye göre hecelemesi nasıldır?",
+  "siklar": [
+   "Simon - Kilo - Four - Uniform - Zulu",
+   "Sierra - Kilo - Four - Ultra - Zulu",
+   "Seven - Kilo - Four - Ultra - Zulu",
+   "Sierra - Kilo - Four - Uniform - Zulu"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-64",
+  "kategori": "İşletme",
+  "soru": "Aşağıdaki kısaltmalardan hangisi ulusal saati ifade eder?",
+  "siklar": [
+   "UTC",
+   "QST",
+   "QTC",
+   "MSA"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-65",
+  "kategori": "İşletme",
+  "soru": "QST kodunun manası aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Hava basıncı",
+   "Parazit",
+   "Bülten",
+   "Sinyal raporu"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-66",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi telsiz haberleşmesinde \"meşgulüm\" ifadesinin Q kodu karşılığıdır?",
+  "siklar": [
+   "QRK",
+   "QRX",
+   "QRL",
+   "QSL"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-67",
+  "kategori": "İşletme",
+  "soru": "1810 -1850 Khz frekans bandı, hangi sınıf amatör telsizciler için verilmiştir?",
+  "siklar": [
+   "A sınıfı",
+   "B sınıfı",
+   "A ve B sınıfı",
+   "Hiçbiri"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-68",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TA8YCA gibi bir çağrı işareti duyulduğunda bu çağrı işareti hangi ilden yapılmış olabilir?",
+  "siklar": [
+   "Niğde",
+   "Manisa",
+   "Malatya",
+   "Yozgat"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-69",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TA1BT gibi bir çağrı işareti duyulduğunda bu çağrı işareti hangi ilden yapılmış olabilir?",
+  "siklar": [
+   "Konya",
+   "Edirne",
+   "Ordu",
+   "Adana"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-70",
+  "kategori": "İşletme",
+  "soru": "90 derece batı boylamında yerel saat 14:10 iken 90 derece doğu boylamında bulunan bir başka yerde saat kaç olacaktır?",
+  "siklar": [
+   "02:10",
+   "19:10",
+   "21:10",
+   "18:10"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-71",
+  "kategori": "İşletme",
+  "soru": "31 Aralık 2001 pazartesi günü Londra'da saat 24:00 iken 90 derece doğu boylamında bulunan başka bir yerde saat kaç olacaktır?",
+  "siklar": [
+   "1 Ocak 2002 Salı, saat 06:00",
+   "31 Aralık 2001 Pazartesi, saat 06:00",
+   "31 Aralık 2001 Pazartesi, saat 18:00",
+   "1 Ocak 2002 Salı, saat 18:00"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-72",
+  "kategori": "İşletme",
+  "soru": "14 Mhz amatör bandını tek başına kullanabilme izni, hangi sınıf amatör telsizcilik belgesi sahiplerine tanınmıştır?",
+  "siklar": [
+   "A sınıfı",
+   "B sınıfı",
+   "C sınıfı",
+   "Hiçbiri"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-73",
+  "kategori": "İşletme",
+  "soru": "B sınıfı amatör telsizcinin kullanamayacağı frekanslar aşağıdakilerden hangileridir?",
+  "siklar": [
+   "144 - 146 Mhz",
+   "1240 - 1300 Mhz",
+   "5650 - 5670 Mhz",
+   "1810 - 1840 Khz"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-74",
+  "kategori": "İşletme",
+  "soru": "TA5BI/2 çağrı kodu için aşağıdaki ifadelerden hangisi doğrudur?",
+  "siklar": [
+   "2.Bölgede çalışan bir amatör istasyonun çağrı işaretidir",
+   "C sınıfı amatör telsizciye ait bir istasyonun çağrı kodudur",
+   "5.Bölgeden 2.Bölgeye geçen amatör telsizcinin çağrı işaretidir",
+   "Hiçbir"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-75",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TA6YCA gibi bir çağrı işareti duyulduğunda bu çağrı işareti hangi ilden yapılmış olabilir?",
+  "siklar": [
+   "Giresun",
+   "Manisa",
+   "Kars",
+   "Yozgat"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-76",
+  "kategori": "İşletme",
+  "soru": "AFET kelimesinin milli fonetik alfabeye göre hecelenmesi nasıl olur?",
+  "siklar": [
+   "Afyon - Fatsa - Erzurum - Tekirdağ",
+   "Ankara - Fatsa - Erzincan - Tokat",
+   "Amasya - Fatsa - Edirne - Tire",
+   "Ankara - Fatsa - Edirne - Trabzon"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-77",
+  "kategori": "İşletme",
+  "soru": "\"Uplink\" kavramı neyi ifade eder?",
+  "siklar": [
+   "Röle giriş frekansını",
+   "Radyolink giriş frekansını",
+   "Uydudan yere olan frekansı (iniş)",
+   "Yerden uyduya olan frekansı (çıkış)"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-78",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi \"Radyo yayın enterferansı\" anlamına gelir?",
+  "siklar": [
+   "TVI",
+   "BCI",
+   "RI",
+   "IF"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-79",
+  "kategori": "İşletme",
+  "soru": "PY çağrı işareti ön eki aşağıdaki ülkelerden hangisine aittir?",
+  "siklar": [
+   "Brezilya",
+   "Hollanda",
+   "İsveç",
+   "Almanya"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-80",
+  "kategori": "İşletme",
+  "soru": "QSX' in uluslararası fonetik alfabeye göre hecelenmesi nasıldır?",
+  "siklar": [
+   "Quebec - Six - X Ray",
+   "Quebec - Sierra - X Ray",
+   "Kilo - Sierra - X Ray",
+   "Kilo - Seven - X Ray"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-81",
+  "kategori": "İşletme",
+  "soru": "QRT kodunun manası nedir?",
+  "siklar": [
+   "Dinlemede kalın veya dinliyorum",
+   "Göndermeyi durdurayım mı",
+   "Mevkiiniz neresidir?",
+   "Mesajım var"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-82",
+  "kategori": "İşletme",
+  "soru": "QRZ kodunun manası nedir?",
+  "siklar": [
+   "V serisi göndereyim mi?",
+   "Beni kim çağırıyor?",
+   "Gücü azaltayım mı?",
+   "Hazırım"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-83",
+  "kategori": "İşletme",
+  "soru": "73 kısaltması mors haberleşmesinde hangi anlama karşılık gelir?",
+  "siklar": [
+   "Göndermenin tam ve doğru olarak alındığını belirtmek",
+   "CQ genel çağrısı",
+   "Selamlar",
+   "İstasyonumu kapatıyorum"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-84",
+  "kategori": "İşletme",
+  "soru": "10100 - 10150 Khz frekans bandına müsaade edilen azami çıkış gücü (PEP) ne kadardır?",
+  "siklar": [
+   "400 W",
+   "150 W",
+   "100 W",
+   "75 W"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-85",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TA8UJ gibi bir çağrı işareti duyulduğunda bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+  "siklar": [
+   "Nevşehir",
+   "Şanlıurfa",
+   "Kars",
+   "Bursa"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-86",
+  "kategori": "İşletme",
+  "soru": "Amatör bandda dinleme halinde iken karşıdan TB3CCW gibi bir çağrı işareti duyulduğunda bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+  "siklar": [
+   "Mersin",
+   "Uşak",
+   "Manisa",
+   "Aydın"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-87",
+  "kategori": "İşletme",
+  "soru": "Aşağıdaki frekanslardan hangisinde SSB haberleşmesi yapılabilir?",
+  "siklar": [
+   "14010 Khz",
+   "7010 Khz",
+   "14250 Khz",
+   "21035 Khz"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-88",
+  "kategori": "İşletme",
+  "soru": "40 m bandı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "21000 - 21450 Khz",
+   "20 - 21 Ghz",
+   "7000 - 7100 Khz",
+   "14000 - 14350 Khz"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-89",
+  "kategori": "İşletme",
+  "soru": "TA2KA çağrı işaretinin özelliği nedir?",
+  "siklar": [
+   "2. Bölgede bulunan bir amatöre ait istasyondur",
+   "Dernek istasyonudur",
+   "Eğitim ve öğretim kuruluşlarına ait istasyondur",
+   "2.bölgede geçici olarak çalışan bir istasyondur"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-90",
+  "kategori": "İşletme",
+  "soru": "TA5ED nin milli fonetik alfabeye göre hecelenmesi nasıldır?",
+  "siklar": [
+   "Trabzon - Afyon - Beş - Edirne - Diyarbakır",
+   "Tekirdağ - Ankara - Beş - Edirne - Denizli",
+   "Trabzon - Ankara - Beş - Erzurum - Düzce",
+   "Trabzon - Ankara - Beş - Edirne - Denizli"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-91",
+  "kategori": "İşletme",
+  "soru": "LA çağrı işareti ön eki hangi ülkeye aittir?",
+  "siklar": [
+   "Hollanda",
+   "Haiti",
+   "Norveç",
+   "Lübnan"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-92",
+  "kategori": "İşletme",
+  "soru": "Aşağıdaki çağrı işareti ön eklerinden hangisi İspanya'ya aittir?",
+  "siklar": [
+   "EA",
+   "EP",
+   "ON",
+   "SU"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-93",
+  "kategori": "İşletme",
+  "soru": "BTK' nın uluslararası fonetik alfabeye göre hecelenmesi nasıldır?",
+  "siklar": [
+   "Bravo - Tango - Kilo",
+   "Bravo - Tango - Kilowat",
+   "Bravo - Toronto - Kilo",
+   "Bravo - Tango - Golf - Mike"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-94",
+  "kategori": "İşletme",
+  "soru": "İki istasyon arasında gönderilen test mesajlarının başına ve sonuna aşağıdaki kelimelerden hangisi ilave edilmelidir?",
+  "siklar": [
+   "Eğitim",
+   "Deneme",
+   "Test",
+   "Tatbikat"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-95",
+  "kategori": "İşletme",
+  "soru": "Amatör istasyonunuzu bir \"SOS\" veya \"MAYDAY\" sinyali göndermek için ne zaman kullanabilirsiniz?",
+  "siklar": [
+   "Sadece denizde bir gemiden iletim yapıyorken",
+   "Sadece bir saatin 15. ve 30. Dakikalarında",
+   "İnsan yaşamına ve mala mevcut bir tehdit olması durumunda",
+   "Ulusal Meteoroloji Dairesi bir meteoroloji uyarısı açıkladığı zaman"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-96",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi \"selamlar\" anlamına gelmektedir?",
+  "siklar": [
+   "73",
+   "88",
+   "66",
+   "55"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-97",
+  "kategori": "İşletme",
+  "soru": "Greenwich'de 20 Ekim saat 23:00 iken 25 derece doğu boylamında tarih ve saat kaçtır?",
+  "siklar": [
+   "21 Ekim saat 00:40",
+   "20 Ekim saat 21:10",
+   "20 Ekim saat 00:40",
+   "21 Ekim saat 11:10"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-98",
+  "kategori": "İşletme",
+  "soru": "Amatör telsiz istasyonunda bulunan mesaj kayıt defterinde bulunması gerek olmayan bilgi aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Haberleşme tarihi ve UTC olarak zaman",
+   "Haberleşme istasyonunun çağrı adı",
+   "Haberleşmenin frekansı",
+   "Kullanılan antenin cinsi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-99",
+  "kategori": "İşletme",
+  "soru": "Bir amatör telsiz istasyonu hangi hallerde şifreli haberleşme yapabilir?",
+  "siklar": [
+   "Sadece yüksek frekanslarda görüşme yaparken",
+   "Yarışmalarda (contest)",
+   "Olağanüstü haberleşme şartlarında",
+   "Amatör telsizciler şifreli haberleşme yapamaz"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-100",
+  "kategori": "İşletme",
+  "soru": "Amatör telsizciler arasında yapılan haberleşmenin alındığını veya anlaşıldığını belirten ve birbirlerine bu durumu onaylatmak için gönderilen belgeye ne ad verilir?",
+  "siklar": [
+   "QSO kartı",
+   "QSL kartı",
+   "QTH kartı",
+   "QRU kartı"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-101",
+  "kategori": "İşletme",
+  "soru": "Bir amatör telsiz istasyonunda bulunan mesaj kayıt defterine (log-book) aşağıda belirtilen bilgilerden hangisinin kayıt edilme zorunluluğu yoktur?",
+  "siklar": [
+   "Hava durumu",
+   "Haberleşme sıra numarası",
+   "Çalışma frekansı",
+   "Emisyon tipi"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-102",
+  "kategori": "İşletme",
+  "soru": "QRV kelimesinin anlamı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Hazır mısın?",
+   "Bulunduğun yer neresidir?",
+   "Saat kaç?",
+   "Başka bir konu var mı?"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-103",
+  "kategori": "İşletme",
+  "soru": "CALL SİGN kelimesinin anlamı nedir?",
+  "siklar": [
+   "Güç",
+   "Kontrol",
+   "Çağrı işareti",
+   "Alındı"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-104",
+  "kategori": "İşletme",
+  "soru": "QSV kelimesinin anlamı nedir?",
+  "siklar": [
+   "Hazır mısın?",
+   "Frekansımı değiştireyim mi?",
+   "Bir dizi V harfi göndereyim mi?",
+   "Daha hızlı göndereyim mi?"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-105",
+  "kategori": "İşletme",
+  "soru": "QRZ kelimesinin anlamı nedir?",
+  "siklar": [
+   "Sinyal şiddetim ne?",
+   "Frekansım değişiyor mu?",
+   "Meşgul müsünüz?",
+   "Beni kim çağırıyor?"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-106",
+  "kategori": "İşletme",
+  "soru": "MAYDAY kelimesinin uluslararası alfabeye göre hecelenmesi ne şekilde yapılır?",
+  "siklar": [
+   "Mike - Alpha - Tosun - Delta - Alpha - Yunus",
+   "Manisa - Aydın - Yankee - Delta - Afyon - Yunus",
+   "Mike - Alpha - Yankee - Delta - Alpha - Yankee",
+   "Manisa - Aydın -Yeliz - Demir - Aydın -Yeliz"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-107",
+  "kategori": "İşletme",
+  "soru": "KEGM kelimesinin uluslararası alfabeye göre hecelenmesi ne şekilde yapılır?",
+  "siklar": [
+   "Kemal - Emin - Galip - Mehmet",
+   "Kilo - Echo - Golf - Mike",
+   "Kilo - Echo - Golf - Mehmet",
+   "Kemal - Echo - Golf - Mike"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-108",
+  "kategori": "İşletme",
+  "soru": "MEHMET kelimesinin ulusal fonetik alfabeye göre hecelenmesi nedir?",
+  "siklar": [
+   "Mehmet - Emin - Hasan - Mehmet - Emin - Turgut",
+   "Mike - Echo - Hotel - Mike - Echo - Tango",
+   "Manisa - Edirne - Hopa - Manisa - Edirne - Trabzon",
+   "Mike - Edirne - Hotel - Mike - Edirne - Tango"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-109",
+  "kategori": "İşletme",
+  "soru": "Herhangi bir istasyon çağrıldığında ve bağlantı kurulduğunda aşağıdakilerden hangisinin yapılması doğrudur?",
+  "siklar": [
+   "Her bağlantı sonunda çağrı işaretleri tekrarlanır",
+   "Simplex kanalda görüşülüyorsa ve uzun süreli görüşülecekse boş bir simplex kanala geçmek",
+   "Cümleler kısa net ve anlaşılır olmalı",
+   "Hepsi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-110",
+  "kategori": "İşletme",
+  "soru": "LZ çağrı işareti aşağıdaki ülkelerden hangisine aittir?",
+  "siklar": [
+   "Romanya",
+   "Yunanistan",
+   "Bulgaristan",
+   "Yugoslavya"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-111",
+  "kategori": "İşletme",
+  "soru": "Aşağıdaki kısaltmalardan hangisi Avrupa kıtasına aittir?",
+  "siklar": [
+   "AF",
+   "EU",
+   "AS",
+   "AN"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-112",
+  "kategori": "İşletme",
+  "soru": "Mors CW haberleşmesinde kullanılan kısalmalardan CFM kelimesinin anlamı nedir?",
+  "siklar": [
+   "Kontrol",
+   "Genel çağrı",
+   "Tasdik etmek",
+   "Tekrar"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-113",
+  "kategori": "İşletme",
+  "soru": "Mors haberleşmesinde kullanılan TX kısalması neyi ifade eder?",
+  "siklar": [
+   "Alıcı",
+   "Verici",
+   "Teşekkür",
+   "Hava raporu"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-114",
+  "kategori": "İşletme",
+  "soru": "TELSİZ kelimesinin uluslararası fonetik alfabeye göre açılımı nedir?",
+  "siklar": [
+   "Tango - Echo - Lima - Sierra - İndia - Zulu",
+   "Train - Echo - Local - South - İndia - Zulu",
+   "Tourus - Emiter - Loop - Sierra - İnch - Zoom",
+   "Tango - Echo - London - Source - İnter - Zaire"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-115",
+  "kategori": "İşletme",
+  "soru": "QSY' nin açılımı nedir?",
+  "siklar": [
+   "Yayını başka frekansa değiştireyim mi?",
+   "Bir daha ne zaman arayacaksın?",
+   "Göndermeyi bırakayım mı?",
+   "Beni kim arıyor?"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-116",
+  "kategori": "İşletme",
+  "soru": "Amatör Telsizcilik Haberleşmesinde kullanılan „BK' kısaltması ne anlama gelir?",
+  "siklar": [
+   "Devam etmekte olan bir yayının kesilmesi için kullanılan sinyal",
+   "Mesaj",
+   "Alındı",
+   "Senin"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-117",
+  "kategori": "İşletme",
+  "soru": "„UR' kısaltmasının anlamı nedir?",
+  "siklar": [
+   "Senin",
+   "Alıcı",
+   "Lütfen",
+   "Verici"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-118",
+  "kategori": "İşletme",
+  "soru": "A sınıfı belgeye sahip olan Amatör telsizcilerin 1810 - 1840 Khz band aralığındaki verici çıkış gücü ne olmalıdır?",
+  "siklar": [
+   "1 W",
+   "9 W",
+   "75 W",
+   "100 W"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-119",
+  "kategori": "İşletme",
+  "soru": "A1A' nın anlamı nedir?",
+  "siklar": [
+   "Genlik Modülasyonlu, çift kenar band modüle edici alt taşıyıcı kullanmayan, sayısal bilgi ihtiva eden tek kanallı açık-kapalı şeklinde anahtarlama sistemi ile çalışan telgraf yayını",
+   "Genlik Modülasyonlu, tek kenar band modüle edici alt taşıyıcı kullanmayan, bilgi ihtiva eden tek kanallı otomatik telgraf yayını",
+   "Genlik Modülasyonlu, çift kenar band analog bilgi ihtiva eden tek kanallı faksimil",
+   "Genlik Modülasyonlu, artık yan band analog bilgi ihtiva eden tek kanallı televizyon yayını"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-120",
+  "kategori": "İşletme",
+  "soru": "J3E' nin anlamı nedir?",
+  "siklar": [
+   "Genlik Modülasyonlu, tek kenar band, taşıyıcı bastırılmış, modüle edici alt taşıyıcı kullanan, sayısal bilgi ihtiva eden, tek kanallı otomatik telgraf yayını",
+   "Genlik Modülasyonlu, tek kenar band, taşıyıcısı bastırılmış, analog bilgi ihtiva eden, tek kanallı faksimil",
+   "Genlik Modülasyonlu, tek kenar band, taşıyıcısı bastırılmış, analog bilgi ihtiva eden, tek kanallı telefon yayını",
+   "Genlik Modülasyonlu, tek kenar band, taşıyıcısı bastırılmış, analog bilgi ihtiva eden, tek kanallı televizyon yayını"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-121",
+  "kategori": "İşletme",
+  "soru": "6 metre band içindeki frekans hangisidir?",
+  "siklar": [
+   "49.00 Mhz",
+   "51.525 Mhz",
+   "28.50 Mhz",
+   "222.15 Mhz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-122",
+  "kategori": "İşletme",
+  "soru": "Bir alıcı –vericideki susturma kontrolünün amacı nedir?",
+  "siklar": [
+   "İstenilen sesin en yüksek seviyesini ayarlamak için kullanılır",
+   "Alıcı –Verici güç düzeyini ayarlamak için kullanılır",
+   "Anten polarizasyonunu ayarlamak için kullanılır",
+   "Hiçbir sinyal alınmadığı zaman gürültüyü kesmek kullanılır"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-123",
+  "kategori": "İşletme",
+  "soru": "20 m bandında RTTY haberleşmesi hangi frekans aralığında yapılabilir?",
+  "siklar": [
+   "14.075 - 14.100 Mhz",
+   "14.050 - 14.075 Mhz",
+   "14.200 - 14.250 Mhz",
+   "14.230 - 14.230 Khz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-124",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde AZOT kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ − ∙ − / − − ∙ − / − ∙ ∙ / ∙",
+   "∙ − / − − − / ∙ ∙ − − / −",
+   "− ∙ − / ∙ ∙ − / ∙ − ∙ / − − ∙ −",
+   "∙ − / − − ∙ ∙ / − − − / −"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-125",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde SAYI kelimesinin açılımı nedir?",
+  "siklar": [
+   "− ∙ − − / ∙ ∙ ∙ − / ∙ − / − ∙ ∙",
+   "− ∙ ∙ − / ∙ ∙ − / − ∙ / ∙ −",
+   "∙ ∙ ∙ / ∙ − / ∙ ∙ / − ∙ − −",
+   "∙ ∙ ∙ / ∙ − / − ∙ − − / ∙ ∙"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-126",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde YENİ kelimesinin açılımı nedir?",
+  "siklar": [
+   "− ∙ − − / ∙ / − ∙ / ∙ ∙",
+   "∙ − / − ∙ − / ∙ ∙ − − / ∙ − ∙",
+   "∙ − ∙ ∙ /∙ ∙ ∙ − / ∙ − ∙ ∙ / ∙",
+   "− − − / ∙ − / ∙ ∙ − / ∙ − ∙"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-127",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde NOTA kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ − / − − − / − ∙ / ∙ ∙",
+   "− ∙ / − − − / − / ∙ −",
+   "∙ − ∙ / − − − / − / ∙",
+   "∙ ∙ − / ∙ − − ∙ / ∙ ∙ ∙ / ∙ −"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-128",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde GRUP kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ − − ∙ / − − ∙ ∙ / ∙ ∙ / ∙ ∙ ∙",
+   "− − ∙ / ∙ − ∙ / − − / ∙ − − ∙",
+   "− ∙ − ∙ / − − ∙ − / ∙ ∙ ∙ − / − ∙ −",
+   "− − ∙ / ∙ − ∙ / ∙ ∙ − / ∙ − − ∙"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-129",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde FİLE kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ ∙ − ∙ / ∙ ∙ / ∙ − ∙ ∙ / ∙",
+   "∙ ∙ − ∙ / ∙ / ∙ − ∙ ∙ / ∙ ∙",
+   "∙ − ∙ ∙ / ∙ ∙ / ∙ − ∙ ∙ / ∙",
+   "∙ − ∙ ∙ / ∙ ∙ / − ∙ − ∙ / ∙"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-130",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde BARAJ kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ ∙ ∙ − / ∙ − / ∙ − ∙ / − ∙ / ∙ − − −",
+   "− ∙ ∙ / ∙ − / ∙ − ∙ / ∙ − / ∙ − −",
+   "− ∙ ∙ ∙ / ∙ − / − ∙ / ∙ − / − − − ∙",
+   "− ∙ ∙ ∙ / ∙ − / ∙ − ∙ / ∙ − / ∙ − − −"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-131",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde ONUR kelimesinin açılımı nedir?",
+  "siklar": [
+   "− − − / − ∙ / ∙ ∙ − / ∙ − ∙",
+   "∙ ∙ ∙ / ∙ − / − − ∙ / − ∙ −",
+   "∙ ∙ ∙ / ∙ − / ∙ ∙ − / ∙ − ∙",
+   "− − − / − ∙ / ∙ ∙ ∙ − / ∙ − ∙"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-132",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde TAH kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ − − / ∙ ∙ / − −",
+   "− / ∙ − / ∙ ∙ ∙ ∙",
+   "∙ − / ∙ ∙ − / − −",
+   "∙ ∙ / ∙ − / ∙ ∙ ∙"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-133",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde ESKİ kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ ∙ / − ∙ / ∙ ∙ − / ∙ − ∙",
+   "∙ / ∙ ∙ ∙ / − ∙ − / ∙ ∙",
+   "− ∙ − / ∙ ∙ ∙ / ∙ − ∙ / − −",
+   "∙ − / ∙ ∙ / ∙ − ∙ / ∙ ∙ − ∙"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-134",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde YAVUZ kelimesinin açılımı nedir?",
+  "siklar": [
+   "− − ∙ − / ∙ − / ∙ ∙ ∙ − / ∙ ∙ − / − − ∙ ∙",
+   "− ∙ − − / − ∙ / − ∙ ∙ ∙ / ∙ ∙ − / − − ∙",
+   "− ∙ − − / ∙ − / ∙ ∙ ∙ − / ∙ ∙ − / − − ∙ ∙",
+   "− ∙ − − / ∙ − / − ∙ ∙ ∙ / ∙ ∙ − / − − ∙"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-135",
+  "kategori": "İşletme",
+  "soru": "Mors alfabesinde AK kelimesinin açılımı nedir?",
+  "siklar": [
+   "∙ − − / ∙ − ∙",
+   "∙ − / − ∙ −",
+   "− ∙ / − ∙ −",
+   "∙ ∙ / ∙ − −"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-136",
+  "kategori": "İşletme",
+  "soru": "7000 – 7100 Khz Frekans bandı aşağıda yazılı bandlardan hangisinin içerisindedir?",
+  "siklar": [
+   "MF",
+   "HF",
+   "UHF",
+   "VHF"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-137",
+  "kategori": "İşletme",
+  "soru": "VHF bandındaki frekans aralığı hangisidir?",
+  "siklar": [
+   "3-30 Mhz",
+   "30-300 Mhz",
+   "300-3000 Khz",
+   "300-3000 Mhz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-138",
+  "kategori": "İşletme",
+  "soru": "Telsiz cihazları arasında haberleşmeyi kolaylaştırmak amacıyla bir verici istasyonundan aldığı sinyalleri otomatik olarak başka bir frekansta alıcılara yayınlayan aktarıcılara ne ad verilir?",
+  "siklar": [
+   "Trafo",
+   "Tekrarlayıcı",
+   "El telsizi",
+   "Mobil telsiz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-139",
+  "kategori": "İşletme",
+  "soru": "Paket data gönderen amatör telsiz istasyonunda aşağıdakilerden hangisi kullanılmaz?",
+  "siklar": [
+   "Anten",
+   "Güç Kaynağı",
+   "Alıcı - Verici",
+   "Mikrofon"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-140",
+  "kategori": "İşletme",
+  "soru": "Amatör Telsiz Hizmetinin beş amacından iki tanesi aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Geçmiş telsiz verilerini korumak ve halkın telsiz geçmişini anlamasına yardımcı olmak",
+   "Yabancı ülkelere telsiz haberleşmelerini geliştirmelerinde yardımcı olmak ve yabancı amatör telsizcilerin ziyaretlerini cesaretlendirmek",
+   "Telsiz elektronik dizaynını modernize etmek ve şematik çizimleri geliştirmek",
+   "Eğitimli telsiz operatörleri ile elektronik uzmanlarının sayısını artırmak ve uluslararası saygınlığı geliştirmek"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-141",
+  "kategori": "İşletme",
+  "soru": "Hangi frekanslar 6 metre bandındadır?",
+  "siklar": [
+   "49.00 Mhz",
+   "52.525 Mhz",
+   "28.50 Mhz",
+   "222.15 Mhz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-142",
+  "kategori": "İşletme",
+  "soru": "Diğer istasyonlardan parazit aldığınızı belirtmek için kullanılan \"Q\" sinyali hangisidir?",
+  "siklar": [
+   "QRM",
+   "QRQ",
+   "QTH",
+   "QSB"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-143",
+  "kategori": "İşletme",
+  "soru": "3.5 Mhz'de hangi amatör band kullanılır?",
+  "siklar": [
+   "15 metre bandı",
+   "20 metre bandı",
+   "70 metre bandı",
+   "80 metre bandı"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "isletme-144",
+  "kategori": "İşletme",
+  "soru": "Aşağıdakilerden hangisi yasaklanmış amatör telsiz yayınıdır?",
+  "siklar": [
+   "Acil yardım almak için amatör telsiz kullanmak",
+   "İş yürütmek için amatör telsiz kullanmak",
+   "Bir taksi veya yiyecek siparişi için amatör bir telefon patch'i kullanmak",
+   "Eve geç geleceğinizi bildirmek için amatör bir telefon patch'i kullanmak"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-145",
+  "kategori": "İşletme",
+  "soru": "Amatör istasyonunuzu ne zaman uçakta çalıştırabilirsiniz?",
+  "siklar": [
+   "Her zaman",
+   "Uçak yalnızca yerde olduğunda",
+   "Yalnızca uçağa komuta eden pilotun onayı ile ve uçağın telsiz teçhizatını kullanmadan",
+   "Yalnızca hava yollarından yazılı izin aldığınızda ve yalnızca uçağın telsiz teçhizatını kullanarak"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-146",
+  "kategori": "İşletme",
+  "soru": "Gönderilecek frekansı seçerken, aşağıdakilerden hangisini yapmanız gerekir?",
+  "siklar": [
+   "Herhangi bir kişinin dinleyip dinlemediğini öğrenmek için CQ' yu ara",
+   "Frekansın meşgul olup olmadığını belirlemek için dinle",
+   "İşaretlerinizin duyulmasına olanak sağlayacak bir frekansta gönderim yapın",
+   "Maksimum çıkış güç için kontrol yapın"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "isletme-147",
+  "kategori": "İşletme",
+  "soru": "Herhangi bir istasyonla temas kurmak için arama yaptığınızı nasıl belli edersiniz?",
+  "siklar": [
+   "Sizin çağrı işaretinizi takiben CQ",
+   "Sizin çağrı işaretinizi takiben RST",
+   "Sizin çağrı işaretinizi takiben QST",
+   "Sizin çağrı işaretinizi takiben SK"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-148",
+  "kategori": "İşletme",
+  "soru": "CQ' nun bir çağrısına cevap verirken neyi göndermelisiniz?",
+  "siklar": [
+   "Diğer istasyonun çağrı işaretini takiben kendi CQ'nuzu",
+   "Kendi çağrı işaretinizi takiben diğer istasyonunun çağrı işaretini",
+   "Diğer istasyonun çağrı işaretini takiben kendi çağrı işaretinizi",
+   "Kendi çağrı işaretinizi takiben bir işaret raporu"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "isletme-149",
+  "kategori": "İşletme",
+  "soru": "50.0 – 50.1 Mhz' de sınırlandırılmış bantta hangi yayın modlarına izin verilir?",
+  "siklar": [
+   "Yalnızca CW",
+   "CW ve RTTY",
+   "Yalnızca SSB",
+   "CW ve SSB"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-150",
+  "kategori": "İşletme",
+  "soru": "Frekansı kullanan iki istasyon arasındaki konuşmayı kesmenin uygun yolu aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Onların gönderimleri arasında kendi çağrı işaretini söylemek",
+   "Bitirmeleri için onları bekleyip sonrasında CQ' yu aramak",
+   "Onların gönderimleri arasında \"break-break\" demek",
+   "Konuşmaya müdahale etmesi için operatörlerden birisini telefona çağırmak"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "isletme-151",
+  "kategori": "İşletme",
+  "soru": "PSK ne demektir?",
+  "siklar": [
+   "Darbe kaydırmalı anahtarlama",
+   "Faz kaydırmalı anahtarlama",
+   "Paket kısa anahtarlama",
+   "Fazlı slayt anahtarlama"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-1",
+  "kategori": "Düzenlemeler",
+  "soru": "ECC ne anlama gelmektedir?",
+  "siklar": [
+   "Elektronik Komite",
+   "Haberleşme Komitesi",
+   "Elektronik Haberleşme Komitesi",
+   "Teknoloji Komitesi"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-2",
+  "kategori": "Düzenlemeler",
+  "soru": "HAREC belgesi Türkiye'de hangi sınıf Amatör Telsizcilik Belgesine karşılık gelmektedir?",
+  "siklar": [
+   "A sınıfı belgeye",
+   "B sınıfı belgeye",
+   "C sınıfı belgeye",
+   "YM sınıfı belgeye"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-3",
+  "kategori": "Düzenlemeler",
+  "soru": "IARU'nun açılımı nedir?",
+  "siklar": [
+   "Uluslararası Haberleşme Ofisi",
+   "Uluslararası Telsiz Haberleşme Ofisi",
+   "Uluslararası Amatör Telsizciler Birliği",
+   "Uluslararası Posta ve Telekomünikasyon İdaresi"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-4",
+  "kategori": "Düzenlemeler",
+  "soru": "CEPT' in hangi tavsiye kararı Amatör İstasyonların CEPT ve CEPT üyesi olmayan ülkelerde sadece geçici olarak kullanılmasını göz önüne alır?",
+  "siklar": [
+   "T/R 61-01",
+   "T/R 61-02",
+   "ECC tavsiye kararı",
+   "ERO tavsiye kararı"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-5",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilere verilen çağrı işareti kaç bölümden oluşur?",
+  "siklar": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-6",
+  "kategori": "Düzenlemeler",
+  "soru": "ITU' nun amacı nedir?",
+  "siklar": [
+   "Frekans tahsislerinin yönetiminde yardımcı olur",
+   "Sadece Deniz Mobil hizmetlerinde frekans tahsisi yapar",
+   "Çağrı işaretlerinin planlamasını yapar",
+   "Sadece Hava araçlarına frekans tahsisi yapar"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-7",
+  "kategori": "Düzenlemeler",
+  "soru": "CEPT' in hangi tavsiye kararı uyumlaştırılmış Amatör Radyo Sınavı Belge düzenlemelerini mümkün kılar?",
+  "siklar": [
+   "ERC 32 raporu",
+   "T/R 61-02 kararı",
+   "T/R 61-01 kararı",
+   "Hiçbiri"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-8",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör Telsizcilik Belgesi hangi dillerde düzenlenmelidir?",
+  "siklar": [
+   "Belgenin düzenlendiği ülkeye ait dilin yanısıra İngilizce, Fransızca ve Almanca olarak düzenlenmeli",
+   "Yalnız İngilizce düzenlenmeli",
+   "Yalnız Almanca düzenlenmeli",
+   "Yalnız Fransızca düzenlenmeli"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-9",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör Telsizcilik Belgesinde hangi bilgiler aranmaz?",
+  "siklar": [
+   "Adı ve Soyadı",
+   "Doğum Tarihi",
+   "Adresi",
+   "Anne adı"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-10",
+  "kategori": "Düzenlemeler",
+  "soru": "ITU Telsiz Regülasyon Kitabının hangi bölümü Amatör Telsiz düzenlemelerini içerir?",
+  "siklar": [
+   "25.bölüm",
+   "32.bölüm",
+   "40.bölüm",
+   "45.bölüm"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-11",
+  "kategori": "Düzenlemeler",
+  "soru": "CEPT ECC 89 raporu neyi tanımlar?",
+  "siklar": [
+   "Harec sınıfı sınav seviyesini",
+   "Çıraklık sınıfı sınav seviyesini",
+   "Giriş sınıfı sınav seviyesini",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-12",
+  "kategori": "Düzenlemeler",
+  "soru": "ITU' nun 25. maddesi neyi kapsar?",
+  "siklar": [
+   "Amatör Radyo Hizmeti ve Amatör Radyo Uydu Hizmetini",
+   "Deniz Radyo Uydu Hizmetini",
+   "Uçak Radyo Uydu Hizmetini",
+   "Uydu Hizmetini"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-13",
+  "kategori": "Düzenlemeler",
+  "soru": "ITU' nun açılımı nedir?",
+  "siklar": [
+   "Uluslararası Telekomünikasyon",
+   "Uluslararası Telekomünikasyon Birliği",
+   "Uluslararası Teknoloji Birliği",
+   "Uluslararası Telekomünikasyon Örgütü"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-14",
+  "kategori": "Düzenlemeler",
+  "soru": "Uluslararası düzenlemelerde CEPT' e göre kaç çeşit Amatör Radyo Lisansı vardır?",
+  "siklar": [
+   "Harec, Novice, Entring",
+   "Technician, General, Advanced",
+   "Technician, General, Extra",
+   "Technician, Tech Plus, General"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-15",
+  "kategori": "Düzenlemeler",
+  "soru": "CEPT' in T/R 61- 01tavsiyesine göre Amatör Telsizcilik Belgesine sahip olan yabancılar, ülkemizde 3 aydan az süre ile kaldıkları zaman kendi çağrı işaretini nasıl kullanmalıdır?",
+  "siklar": [
+   "Kendi çağrı işareti önüne TA ve TB eklemelidir",
+   "Kendi çağrı işaretini kullanamaz",
+   "Kendi çağrı işaretinin sonuna ülke kodunu eklemelidir",
+   "Sadece kendi çağrı işaretini kullanır"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-16",
+  "kategori": "Düzenlemeler",
+  "soru": "CEPT' in açılımı nedir?",
+  "siklar": [
+   "Telekomünikasyon Birliği",
+   "Posta Telekomünikasyon Birliği",
+   "Avrupa Posta ve Telekomünikasyon İdareleri Birliği",
+   "Posta İdareleri Birliği"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-17",
+  "kategori": "Düzenlemeler",
+  "soru": "Frekans tahsisine ihtiyaç duyulmayan, özel amaçlar için tahsis edilmiş frekans bandlarında ve çıkış gücünde çalışan, diğer sistemlerde elektromanyetik girişime sebep olmadan ve elektromanyetik girişime açık olarak kullanılan kurumca belirlenen teknik düzenlemelere uygun telsiz cihaz ve sistemlerinin herhangi bir telsiz kurma ve kullanma iznine ve telsiz ruhsatnamesine ihtiyaç göstermeksizin kurulması ve kullanılması ile ilgili usus ve esasları belirleyen yönetmelik aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Deniz ve Hava Bandı Telsiz Haberleşme Sistemlerinin Kurulması, Kullanım İzinlerinin Verilmesi, Ruhsatlandırılması ile Tarifelerinin Düzenlenmesine Dair Yönetmelik",
+   "Özel Telsiz Sistemleri Yönetmeliği",
+   "Amatör Telsizcilik Sınav ve Belgelendirme Yönetmeliği",
+   "Telsiz İşlemlerine İlişkin Usul ve Esaslar Hakkında Yönetmelik"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-18",
+  "kategori": "Düzenlemeler",
+  "soru": "Özel Telsiz Sistemleri yönetmeliğinin yayınlanması ile hangi yönetmelik yürürlülükten kaldırılmıştır?",
+  "siklar": [
+   "Amatör Telsiz Yönetmeliği",
+   "2813 sayılı Telsiz kanunu",
+   "Spektrum Yönetimi Yönetmeliği",
+   "Kriptolu Telsiz yönetmeliği"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-19",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör Radyo Planında aşağıdakilerden hangisi bulunmaz?",
+  "siklar": [
+   "Dalga boyu",
+   "Verici çıkış gücü",
+   "Frekans bandı",
+   "Çağrı işareti"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-20",
+  "kategori": "Düzenlemeler",
+  "soru": "B sınıfı amatör telsizciler bir A sınıfı amatör telsizciye ait istasyonda ve nezaretinde:",
+  "siklar": [
+   "Sadece kendilerine tahsisli frekanslarda çalışma yapabilirler",
+   "Tüm amatör frekanslarda çalışma yapabilirler",
+   "3520 -3610 Khz ve 21090 - 21150 Khz de çalışma yapabilirler",
+   "100 W çıkış gücünü aşmamak kaydıyla çalışma yapabilirler"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-21",
+  "kategori": "Düzenlemeler",
+  "soru": "Hiçbir maddi, kişisel veya siyasi çıkar gözetmeden, sadece kendi istek ve çabası ile telsiz iletişim teknikleri alanında, kendini yetiştirmek amacıyla ulusal ve uluslararası amatör telsizcilik faaliyetinde bulunmak isteyenlere ne denir?",
+  "siklar": [
+   "Afet ve Acil Durum Operatörü",
+   "Amatör Telsizci",
+   "Geçici Amatör Telsizci",
+   "Sorumlu Operatör"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-22",
+  "kategori": "Düzenlemeler",
+  "soru": "Türkiye ile mütekabiliyet anlaşması bulunan ülkelerden alınmış amatör telsizcilik belgesine sahip olup, Türkiye'de üç aydan fazla faaliyette bulunmak isteyen amatör telsizcilere en çok bir yıla kadar verilen belgeye ne ad verilir?",
+  "siklar": [
+   "Oturma Belgesi",
+   "SWL Belgesi",
+   "Amatör Telsizcilik Belgesi",
+   "Geçici Amatör Telsizcilik Belgesi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-23",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör telsizcilik haberleşmesinde izin verilen çıkış gücü, emisyon, band genişliği ve frekansları gösteren plan ne ad verilir?",
+  "siklar": [
+   "HF Telefon Frekans Planı",
+   "Amatör Radyo Band Planı",
+   "VHF Frekans Band Planı",
+   "HF Teleks Frekans Planı"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-24",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör telsiz haberleşmesi kayıtlarının tutulması amacıyla kullanılan deftere ne denir?",
+  "siklar": [
+   "Haberleşme defteri",
+   "Haberleşme kayıt defteri",
+   "Nöbet defteri",
+   "Hiçbiri"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-25",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre sorumlu operatör kimdir?",
+  "siklar": [
+   "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, C sınıfı belgeye sahip amatör telsizci",
+   "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, B sınıfı belgeye sahip amatör telsizci",
+   "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, A sınıfı belgeye sahip amatör telsizci",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-26",
+  "kategori": "Düzenlemeler",
+  "soru": "Aralarında fiziki bağlantı olmaksızın, elektromanyetik dalgalar yoluyla, açık, kodlu veya kriptolu ses ve veri almaya, vermeye veya yalnızca almaya ya da vermeye yarayan sistemlere ne denir?",
+  "siklar": [
+   "Telli Sistem",
+   "Telsiz Sistem",
+   "Teleks Sistem",
+   "Telgraf Sistem"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-27",
+  "kategori": "Düzenlemeler",
+  "soru": "SWL' nin anlamı nedir?",
+  "siklar": [
+   "3-30 Mhz frekans bandı arasında ulusal ve uluslararası yayın yapan istasyonları dinleyen kısa dalga dinleyicisi",
+   "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, A sınıfı belgeye sahip amatör telsizciyi",
+   "Türkiye' de 3 aydan az faaliyette bulunmak isteyen amatör telsizciyi",
+   "Amatör Telsizcilik Belgesine sahip gerçek kişileri"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-28",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, A sınıfı amatör telsizcilik belgesine sahip sorumlu operatörü bulunmak kaydıyla amatör telsiz istasyonu kuracak olan amatör telsiz dernekleri, eğitim ve öğretim kurumları, afet ve acil durum haberleşmesinde görev alan kuruluşlar, izcilik kuruluşları, araştırma kurumları ve benzerlerine ne ad verilir?",
+  "siklar": [
+   "Sorumlu Operatör",
+   "Amatör Telsizci",
+   "Amatör Telsiz İstasyonu",
+   "Organizasyon"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-29",
+  "kategori": "Düzenlemeler",
+  "soru": "ERO'nun açılımı nedir?",
+  "siklar": [
+   "Avrupa Haberleşme Ofisi",
+   "Avrupa Telgraf Ofisi",
+   "Avrupa Radyo Haberleşme Ofisi",
+   "Avrupa Telefon Ofisi"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-30",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, organizasyonlar tarafından kurulan analog veya digital aktarıcı veya röle istasyonlarına tahsis edilen ön ek aşağıdakilerden hangisidir?",
+  "siklar": [
+   "TA",
+   "TB",
+   "TC",
+   "YM"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-31",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilerin çağrı işaretinde kullanılan bölge bölge sayısı kaçtır?",
+  "siklar": [
+   "7",
+   "8",
+   "10",
+   "12"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-32",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsiz Dernekleri için verilen çağrı işaretinde son ekin ilk harfine hangi harf verilir?",
+  "siklar": [
+   "K",
+   "X",
+   "E",
+   "S"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-33",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, B ve C sınıfı Amatör Telsizcilik Belgesine sahip olanların çağrı işareti hangi ön ek ile başlar?",
+  "siklar": [
+   "TA",
+   "TB",
+   "TC",
+   "YM"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-34",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilere verilen çağrı işaretlerinde son ekin ilk harfinde hangi harf kullanılmaz?",
+  "siklar": [
+   "Q",
+   "Z",
+   "E",
+   "X"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-35",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, ikamet adresi değişen amatör telsizciler ile organizasyonlar yeni adreslerini kaç ay içinde Kıyı Emniyeti Genel Müdürlüğüne bildirmek zorundadır?",
+  "siklar": [
+   "1 ay",
+   "2 ay",
+   "3 ay",
+   "4 ay"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-36",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Afet ve Acil Durum haberleşmesinde görev alan kuruluşlara verilen çağrı işaretinin son ekin ilk harfi aşağıdakilerden hangisidir?",
+  "siklar": [
+   "K",
+   "X",
+   "E",
+   "S"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-37",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesinin yenilenmemesi, organizasyonun feshi, tasfiyesi veya yetkilisinin müracaatı üzerine iptal edilmesi, bölge değişikliği gibi durumlarda çağrı işareti kaç yıl süre ile tahsis edilemez?",
+  "siklar": [
+   "5 yıl",
+   "10 yıl",
+   "15 yıl",
+   "20 yıl"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-38",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilerin özel etkinliklerinde kullanılmak üzere çağrı işareti kaç gün tahsis edilir?",
+  "siklar": [
+   "20 gün",
+   "30 gün",
+   "40 gün",
+   "60 gün"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-39",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Sınavına girme yaşı kaçtır?",
+  "siklar": [
+   "7 yaş",
+   "12 yaş",
+   "16 yaş",
+   "18 yaş"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-40",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Lisans düzeyinde hangi bölüm de okuyan adaylar teknik konulardan sınava tabi olmazlar?",
+  "siklar": [
+   "Fizik",
+   "Biyoloji",
+   "Kimya",
+   "İnşaat"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-41",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, A ve B sınıfı için oluşturulan 50 sorudan en az kaç puan alanlar A sınıfı Amatör Telsizcilik Belgesi almaya hak kazanır?",
+  "siklar": [
+   "60 puan",
+   "70 puan",
+   "75 puan",
+   "80 puan"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-42",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör Telsiz İstasyonunun frekansını, gücünü ve emisyonunu gösteren ulusal yönetmelik hangisidir?",
+  "siklar": [
+   "Özel Telsiz Sistemleri Yönetmeliği",
+   "Amatör Telsiz Yönetmeliği",
+   "2813 sayılı Telsiz Kanunu",
+   "Spektrum Yönetimi Yönetmeliği"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-43",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesi kimlere verilmez?",
+  "siklar": [
+   "Sınavda başarılı olan T.C. vatandaşlarına",
+   "Mütekabiliyet anlaşması olan ülkelerden Amatör Telsizcilik Belgesi olan T.C. vatandaşlarına",
+   "Mütekabiliyet anlaşması olan ülkelerden Amatör Telsizcilik Belgesi olan yabancılara",
+   "Kamu hizmetinden yasaklananlara"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-44",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesi almaya hak kazananlardan belge düzenlemesi sırasında aşağıdakilerden hangisi istenmez?",
+  "siklar": [
+   "Fotoğraf",
+   "T.C. kimlik numarası beyanı",
+   "Sabıka kaydı olmadığına dair beyan",
+   "Oturma belgesi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-45",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Türkiye'de 3 aydan fazla geçici amatör telsizcilik faaliyetinde bulunacak olan yabancılardan belge düzenlemesi sırasında aşağıdakilerden hangisi istenmez?",
+  "siklar": [
+   "Vekâletname",
+   "Oturma belgesi",
+   "Pasaport fotokopisi",
+   "Fotoğraf"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-46",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, yabancılara geçici olarak tahsis edilen çağrı işaretinin süresi ne kadardır?",
+  "siklar": [
+   "3 ay",
+   "6 ay",
+   "Otuma belge süresi kadar",
+   "9 ay"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-47",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesinin süresinin dolması halinde yenilenmesi sırasında T.C. vatandaşlarından hangi belge istenmez?",
+  "siklar": [
+   "Süresi dolan belgenin aslı",
+   "Fotoğraf",
+   "Yenileme ücretinin ödendiğine dair belge aslı",
+   "Oturma belgesi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-48",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, SWL belgesinin süresi ne kadardır?",
+  "siklar": [
+   "3 yıl",
+   "5 yıl",
+   "10 yıl",
+   "Süresiz"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-49",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, SWL belgesi almak isteyenlere düzenlenecek olan çağrı işaretinde, bölge numarasından sonra hangi numara verilir?",
+  "siklar": [
+   "2 rakamlı sıra numarası",
+   "3 rakamlı sıra numarası",
+   "Bulunduğu ilin trafik kodu numarası",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-50",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Haberleşmesinde aşağıdakilerden hangisi yasaklanan uygulamalardan değildir?",
+  "siklar": [
+   "Amatör Telsiz İstasyonunun herhangi bir maddi çıkar, vaat veya bir bedel karşılığı kullanılması",
+   "Amatörlere ayrılan frekans bandlarında radyo ve televizyon yayınlarının yapılması",
+   "Üçüncü şahıs mesajların para, ücret, veya maddi çıkar karşılığında aktarılması",
+   "İşletme kurallarına uyulması"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-51",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Haberleşmesinde Çağrı işareti hangi durumlarda iptal edilmez?",
+  "siklar": [
+   "Organizasyonların feshi",
+   "Amatör Telsizcilik Haberleşmesine ilişkin usul ve esaslarda belirtilen aykırı davranışların tespiti halinde",
+   "Türk ceza kanununun 216. maddesinde yazılı halkı, sınıf, din, mezhep veya bölge farklılığı gözeterek kin ve düşmanlığa açıkça tahrik etmek suçlarından mahkûm olanlar",
+   "Amatör Telsizcinin ölümü veya vesayet altına alınması"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "duzenleme-52",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, amatör telsizcilik sınavında sınav görevlileri tarafından kopya çektiği tespit edilenlerin sınav kâğıtları iptal edilir. Kopya çekenler ne zaman tekrar sınava girebilir?",
+  "siklar": [
+   "1 sınav dönemi sonra",
+   "2 sınav dönemi sonra",
+   "3 sınav dönemi sonra",
+   "1 yıl sonra"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-53",
+  "kategori": "Düzenlemeler",
+  "soru": "AMPR aşağıdakilerden hangisini ifade eder?",
+  "siklar": [
+   "Amatör Paket Radyo Sistemini",
+   "Uluslararası Telsiz Birliğini",
+   "Hızlı Taramalı Televizyon Sistemini",
+   "Yavaş Taramalı Televizyon Sistemini"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-54",
+  "kategori": "Düzenlemeler",
+  "soru": "5809 sayılı Elektronik Haberleşme Kanunun 43. maddesi gereği Amatör Telsizcilik Sınavını yapma ve belge verme işlemleri hangi kuruluşa devredilmiştir?",
+  "siklar": [
+   "Bilgi Teknolojileri ve İletişim Kurumu",
+   "Posta ve Telgraf İdaresi",
+   "Kıyı Emniyeti Genel Müdürlüğü",
+   "Türkiye Radyo ve Televizyon Kurumu"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-55",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, YM1KABC olarak tanımlanan çağrı işareti hangi organizasyona verilir?",
+  "siklar": [
+   "Afet ve Acil Durum haberleşmesinde görev alan kuruluşa",
+   "Amatör Telsiz Derneklerine",
+   "Eğitim ve Öğretim Kurumlarına",
+   "İzcilik Kuruluşlarına"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-56",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, YM2SABC olarak tanımlanan çağrı işareti hangi organizasyona verilir?",
+  "siklar": [
+   "Eğitim ve Öğretim Kurumlarına",
+   "Araştırma Kurumlarına",
+   "İzcilik Kuruluşlarına",
+   "Afet ve Acil Durum haberleşmesinde görev alanlara"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-57",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik sınavları yılda en az kaç kez yapılır?",
+  "siklar": [
+   "1 kez",
+   "2 kez",
+   "3 kez",
+   "4 kez"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-58",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesi kaç yılda bir yenilenir?",
+  "siklar": [
+   "5 yıl",
+   "10 yıl",
+   "3 yıl",
+   "Süresiz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-59",
+  "kategori": "Düzenlemeler",
+  "soru": "Yürürlükteki yönetmeliğe göre, aşağıdakilerden hangileri Amatör Telsizci olamazlar?",
+  "siklar": [
+   "Devlet memurları",
+   "Silahlı Kuvvetler personeli",
+   "12 yaşından küçük ve kamu hizmetlerinden yasaklı olanlar",
+   "Telsiz ithalatçı ve imalatçı firma sahipleri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-60",
+  "kategori": "Düzenlemeler",
+  "soru": "Türkiye, ITU' ya göre hangi bölge içinde yer almaktadır?",
+  "siklar": [
+   "21",
+   "20",
+   "3",
+   "1"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-61",
+  "kategori": "Düzenlemeler",
+  "soru": "Yasa ve yönetmeliklere uygun olarak sağlanan her türlü haberleşme hizmetini engelleyen, haberleşmede kesinti doğuran veya kalitelerini bozan her türlü yayın veya elektromanyetik etkiye ne denir?",
+  "siklar": [
+   "Distorsiyon",
+   "Emisyon",
+   "Enterferans",
+   "Vibrasyon"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-62",
+  "kategori": "Düzenlemeler",
+  "soru": "Amatör Telsizcilik sınavı, aşağıdaki konulardan hangisini kapsamaz?",
+  "siklar": [
+   "Telsiz alıcı devreleri",
+   "Q kodlarının anlam ve kullanımlarını",
+   "Telsiz telefon ücret hesaplaması",
+   "Telsiz işletme kuralları"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-63",
+  "kategori": "Düzenlemeler",
+  "soru": "Erzincan'da deprem afeti sırasında kurulan bir istasyonda hangi çağrı işareti kullanılmaz?",
+  "siklar": [
+   "TA9EQ",
+   "TA7EQ",
+   "TA7KA",
+   "YM7EQ"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "duzenleme-64",
+  "kategori": "Düzenlemeler",
+  "soru": "Geçici olarak Almanya'dan ülkemize gelen ve Antalya'da telsiz haberleşmesi yapmak isteyen DL5YCQ çağrı işaretli A sınıfı bir amatör telsizci, haberleşmesinde hangi çağrı işaretini kullanır?",
+  "siklar": [
+   "DL5YCQ / TA4",
+   "TA4 / DL5YCQ",
+   "TA4YCQ",
+   "YM4 / DL5YCQ"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "duzenleme-65",
+  "kategori": "Düzenlemeler",
+  "soru": "ITU tarafından Türkiye'ye tahsis edilmiş ve amatör telsiz haberleşmesinde kullanılan çağrı işareti ön ekleri aşağıdakilerden hangisidir?",
+  "siklar": [
+   "TC - TR - TK",
+   "TR - YL - TC",
+   "YM - TA - TB - TC",
+   "TU - YL - TR"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-66",
+  "kategori": "Düzenlemeler",
+  "soru": "10450 - 10452 Mhz frekans band aralığını kullanma müsaadesi, hangi amatör telsizcilik belgesine verilmiştir?",
+  "siklar": [
+   "A sınıfı",
+   "B sınıfı",
+   "A ve B sınıfı",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "duzenleme-67",
+  "kategori": "Düzenlemeler",
+  "soru": "Bir Amatör Telsiz İstasyonunda aşağıdaki faaliyetlerden hangisi yapılabilir?",
+  "siklar": [
+   "Amatör Telsiz İstasyonu vasıtasıyla müzik yayını yapılması",
+   "Radyo ve Televizyon yayınlarının doğrudan veya banttan yayınlanması",
+   "Olağanüstü hallerde yanlış veya yanıltıcı yayın yapılması",
+   "Amatör Telsiz Haberleşmesi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-1",
+  "kategori": "Teknik",
+  "soru": "Duran dalga oranı (SWR) aşağıdakilerden hangisi olamaz?",
+  "siklar": [
+   "0",
+   "1",
+   "10",
+   "Sonsuz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-2",
+  "kategori": "Teknik",
+  "soru": "Besleme hattı tiplerinden biri olan çıplak iki telli hat, izolatör çubukları ile sabit mesafede tutulurlar. İki tel arasındaki mesafe aşağıdakilerden hangisine bağlıdır?",
+  "siklar": [
+   "Karakteristik empedansa",
+   "Kullanılan telin direncine",
+   "Havadaki nem oranına",
+   "Hiçbirine"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-3",
+  "kategori": "Teknik",
+  "soru": "1 W ve 1 Mohm ‘luk bir dirençten geçirilebilecek maksimum akım aşağıdakilerden hangisidir?",
+  "siklar": [
+   "10⁻⁶ A",
+   "10⁻³ A",
+   "0.1 mA",
+   "10⁻¹² A"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-6",
+  "kategori": "Teknik",
+  "soru": "Girişine 10 kilohertz frekansında bir sinyal verilen bir frekans katlayıcıdan 120 Kilohertzlik bir çıkış isteniyorsa, aşağıdaki devrelerden hangisine ihtiyaç duyulur?",
+  "siklar": [
+   "Frekans dörtleyici",
+   "Bir frekans dörtleyici ve bir frekans ikileyici",
+   "Bir frekans üçleyici ve bir frekans ikileyici",
+   "Bir frekans dörtleyici ve bir frekans üçleyici"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-7",
+  "kategori": "Teknik",
+  "soru": "SWR değerlerindeki düzensiz değişikliklerle ne gösteriliyor olabilir?",
+  "siklar": [
+   "Verici modüle ediliyor",
+   "Besleme hattı veya anteninizdeki gevşek bağlantı",
+   "Verici aşırı modüle ediliyor",
+   "Diğer istasyonlardan karışma sinyalinizi bozuyor"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-8",
+  "kategori": "Teknik",
+  "soru": "Bir süperheterodin alıcı 880 Khz'e ayarlanmıştır. Alıcının ara frekansı 455 Khz olduğuna göre lokal osilatör frekansı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "1335 Khz",
+   "1790 Khz",
+   "2000 Khz",
+   "880 Khz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-9",
+  "kategori": "Teknik",
+  "soru": "Bir SSB vericisinin çıkış katında hangi yükselteç türü kullanılır?",
+  "siklar": [
+   "A sınıfı",
+   "B sınıfı",
+   "C sınıfı",
+   "AB sınıfı"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-10",
+  "kategori": "Teknik",
+  "soru": "455 Khz ara frekanslı bir alıcı, 3775 Khz'i dinlemek üzere ayarlanmıştır. Lokal osilatör frekansı sinyal frekansından büyük olduğunda bu alıcının hayal frekansı (image frequency) nedir?",
+  "siklar": [
+   "4685 Khz",
+   "3320 Khz",
+   "4230 Khz",
+   "2865 Khz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-11",
+  "kategori": "Teknik",
+  "soru": "Bir SSB vericisinin dengeli modülatör çıkışında aşağıdakilerden hangileri vardır?",
+  "siklar": [
+   "Tam taşıyıcı ve çift yan band",
+   "Tam taşıyıcı ve tek yan band",
+   "Sadece çift yan band",
+   "Sadece tek yan band"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-12",
+  "kategori": "Teknik",
+  "soru": "Bir yarım dalga anteninin boyu 7.5 metredir. Bu antenin yaklaşık rezonans frekansı nedir?",
+  "siklar": [
+   "15 Mhz",
+   "20 Mhz",
+   "25 Mhz",
+   "30 Mhz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-13",
+  "kategori": "Teknik",
+  "soru": "Bir verici istasyonunun frekansı yerine bazen bir uzunluk verilir. Metre cinsinden verilen bu uzunluk aşağıdakilerden hangisinin ölçüsüdür?",
+  "siklar": [
+   "Elektromanyetik dalgaların yayılabileceği en uygun yüksekliğin",
+   "Yayın yapılan frekansa karşılık gelen dalga boyunun",
+   "Antenin yerden yüksekliğinin",
+   "Anteni vericiye bağlayan iletim hattının ideal boyunun"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-14",
+  "kategori": "Teknik",
+  "soru": "10 Mhz'de rezonansa gelen çeyrek dalga bir antenin boyu yaklaşık olarak aşağıdakilerden hangisidir?",
+  "siklar": [
+   "7.5 m",
+   "15 m",
+   "20 m",
+   "30 m"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-16",
+  "kategori": "Teknik",
+  "soru": "Aşağıdaki antenlerden kazancı en yüksek olan hangisidir?",
+  "siklar": [
+   "İzotropik anten",
+   "Yatay dipol",
+   "Çeyrek dalga markoni",
+   "Yagi"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-18",
+  "kategori": "Teknik",
+  "soru": "Trap (kapanlı) antenin kullanım avantajı nedir?",
+  "siklar": [
+   "Yönlü anten olması",
+   "Tam dalga anten olması",
+   "Çok bandda çalışabilmesi",
+   "Çok kazançlı olması"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-19",
+  "kategori": "Teknik",
+  "soru": "Şehir merkezine konacak bir röle anteni için aşağıdakilerden hangisi uygundur?",
+  "siklar": [
+   "Yagi",
+   "Çeyrek dalga dikey",
+   "Yatay dipol",
+   "Hiçbiri Kahverengi Turuncu Altın Kırmızı"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-21",
+  "kategori": "Teknik",
+  "soru": "Paralel bağlı 12 pf, 15 pf ve 20 pf'lik üç kondansatörün toplam değeri (eşdeğer kapasitans) nedir?",
+  "siklar": [
+   "5 pf",
+   "47 pf",
+   "8 pf",
+   "56 pf"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-22",
+  "kategori": "Teknik",
+  "soru": "İletim halinde olan bir germanyum diyod'un uçları arasındaki voltaj düşümü yaklaşık ne kadardır?",
+  "siklar": [
+   "0.3 V",
+   "0.6 V",
+   "0.7 V",
+   "1.3 V"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-24",
+  "kategori": "Teknik",
+  "soru": "Aşağıdaki elektronik parçalardan hangisi alternatif akımın endüksiyon yolu ile bir devreden başka bir devreye aktarılması prensibi ile çalışır?",
+  "siklar": [
+   "Kondansatörler",
+   "Transistörler",
+   "Transformatörler",
+   "Dirençler"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-27",
+  "kategori": "Teknik",
+  "soru": "Sinüs şeklindeki bir dalganın etkin (RMS) değeri 200 volt'tur. Bu gerilimin tepe değeri ne kadardır?",
+  "siklar": [
+   "200 volt",
+   "141 volt",
+   "282 volt",
+   "380 volt"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-30",
+  "kategori": "Teknik",
+  "soru": "Bir güç kaynağının beslediği devrede yük akımı geniş sınırlar içinde hızla değişiyor ise, bu güç kaynağının çıkışında hangi tip filtre kullanılmalıdır?",
+  "siklar": [
+   "RC filtre",
+   "Kondansatör filtre",
+   "Girişi şok bobinli kondansatör filtre",
+   "Filtre kullanılmamalıdır"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-31",
+  "kategori": "Teknik",
+  "soru": "Bir RF filtrede kullanılacak kondansatör aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Alüminyum elektrolitik",
+   "Tantalyum elektrolitik",
+   "Seramik",
+   "Polikarbonat dielektrikli"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-32",
+  "kategori": "Teknik",
+  "soru": "Bir yükselteçte çıkış gücü dBm cinsinden veriliyor. Aynı gücün Watt cinsinden değeri hesaplanırken alınan referans çarpan değeri aşağıdakilerden hangisidir?",
+  "siklar": [
+   "10 watt",
+   "1 watt",
+   "1 miliwatt",
+   "10 miliwatt"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-35",
+  "kategori": "Teknik",
+  "soru": "Zener diyodun kullanılmasının ana amacı nedir?",
+  "siklar": [
+   "RF deteksiyonu",
+   "Kazanç elde etme",
+   "Gürültüyü azaltma",
+   "Sabit gerilim elde etme"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-36",
+  "kategori": "Teknik",
+  "soru": "Toprak (yer) dalgaları hangi tür haberleşmede kullanılır?",
+  "siklar": [
+   "Yüksek frekans – kısa mesafe",
+   "Yüksek frekans – uzun mesafe",
+   "Alçak frekans – kısa mesafe",
+   "Alçak frekans – uzun mesafe"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-37",
+  "kategori": "Teknik",
+  "soru": "Güneş lekelerinin ve buna bağlı patlamaların, yüksek frekans haberleşmesini etkilediği bilinmektedir. Bu etkinin periyodu ne kadardır?",
+  "siklar": [
+   "15 yıl",
+   "11 yıl",
+   "13 yıl",
+   "6 yıl"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-38",
+  "kategori": "Teknik",
+  "soru": "Aşağıdakilerden hangisi geniş bandlı ve devamlı bir enterferans kaynağıdır?",
+  "siklar": [
+   "Bir elektrik anahtarı",
+   "Bir floresant lamba",
+   "Bir mikrodalga vericisi",
+   "Kollektör ve fırça teması zayıf bir elektrik motoru"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-39",
+  "kategori": "Teknik",
+  "soru": "Fading olayı nasıl oluşur?",
+  "siklar": [
+   "Atlama bölgesinde sinyal alınmaması durumunda",
+   "Verici antenden binlerce km uzaklıkta sinyal alınmaması durumunda",
+   "Çok atlamalı çeşitli dalgaların, birbirlerini bazen yok ederek, bazen de kuvvetlendirerek aynı noktaya erişmeleri halinde",
+   "Tek atlamalı sinyalin diğerine nazaran kuvvetli olması nedeni ile"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-40",
+  "kategori": "Teknik",
+  "soru": "Aşağıdaki verici çıkış kat tiplerinden hangisinde nispeten daha çok harmonik üretilir?",
+  "siklar": [
+   "C sınıfı",
+   "B sınıfı",
+   "AB sınıfı",
+   "A sınıfı"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-41",
+  "kategori": "Teknik",
+  "soru": "Geniş bandlı bir güç kuvvetlendirici çıkışında aşağıdakilerden hangisi kullanılır?",
+  "siklar": [
+   "Yüksek geçiren filtre",
+   "Alçak geçiren filtre",
+   "Dirençli bastırıcı",
+   "Şebeke filtresi"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-42",
+  "kategori": "Teknik",
+  "soru": "Çıkışında band geçiren filtre ile donatılmış bir VHF verici:",
+  "siklar": [
+   "Üretilen tüm frekansları keser.",
+   "Üretilen tüm harmonikleri geçirir.",
+   "Üretilen tüm alt harmonikleri geçirir.",
+   "Sadece istenilen frekansları en az kayıpla geçirir."
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-43",
+  "kategori": "Teknik",
+  "soru": "Bir amatör telsizcinin komşusu, telsiz istasyonunun müzik setine yaptığı enterferanstan şikâyetçidir. Mümkün olan çözüm aşağıdakilerden hangisi olabilir?",
+  "siklar": [
+   "Verici çıkışına ferrit filtre konulması.",
+   "Verici çıkış uçları arasına bir kondansatör bağlanması.",
+   "Müzik setinin hoparlör bağlantılarının ekranlı kablo ile yapılması",
+   "Vericinin çıkışının çıplak iki telli hat ile yapılması."
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-44",
+  "kategori": "Teknik",
+  "soru": "RF akımları ile çalışan bir elektronik cihaz:",
+  "siklar": [
+   "Topraklanmamalıdır",
+   "Batarya ile beslenmelidir",
+   "Mümkün olduğunca iyi ekranlanmalıdır",
+   "Hepsi"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-45",
+  "kategori": "Teknik",
+  "soru": "144 Mhz'in üçüncü harmoniği aşağıdaki bandlardan hangisine düşer?",
+  "siklar": [
+   "UHF Bandı",
+   "FM broadcast",
+   "Hava bandı",
+   "SHF bandı"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-46",
+  "kategori": "Teknik",
+  "soru": "Sinüs şeklinde bir dalganın efektif (RMS) değeri 12 volttur. Tepeden tepeye değeri aşağıdakilerden hangisidir?",
+  "siklar": [
+   "16.97 V",
+   "24 V",
+   "33.9 V",
+   "36.4 V"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-47",
+  "kategori": "Teknik",
+  "soru": "AGC katının işlevi aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Amplifikatör güç kontrolü",
+   "Alt-geçirgen doğrulma",
+   "Otomatik çıkış kontrolü",
+   "Otomatik kazanç kontrolü"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-48",
+  "kategori": "Teknik",
+  "soru": "Bir çıkış katının aşırı sürülmesi:",
+  "siklar": [
+   "Yüksek SWR' ye neden olur",
+   "Çıkış gücünü arttırır",
+   "Yüksek seviyeli harmonik üretir",
+   "Çıkış transistörünü yakar"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-49",
+  "kategori": "Teknik",
+  "soru": "Bir FM sinyalinin güçlendirilmesi sırasında kullanılacak en etkili güçlendirici sınıfı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "A sınıfı",
+   "AB sınıfı",
+   "B sınıfı",
+   "C sınıfı"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-50",
+  "kategori": "Teknik",
+  "soru": "Bir yapay yük üzerine uygulanan RF akımı ölçülmek istenirse, aşağıdaki ampermetre tiplerinden hangisi kullanılır?",
+  "siklar": [
+   "Hareketli bobinli",
+   "50 Hz'e ayarlı, demir göbekli",
+   "Thermocouple cihazlı",
+   "Hiçbiri"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-51",
+  "kategori": "Teknik",
+  "soru": "Bir akortlu devrenin rezonans frekansı aşağıdaki cihazlardan hangisi ile bulunur?",
+  "siklar": [
+   "DC Voltmetre",
+   "Grid-dip metre",
+   "Sayısal frekans metre",
+   "Ohm-metre"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-52",
+  "kategori": "Teknik",
+  "soru": "Bir thermocouple elemanı ile:",
+  "siklar": [
+   "Direnç ölçülür",
+   "Sıcaklık ölçülür",
+   "Elektrik alanı ölçülür",
+   "Manyetik alan ölçülür"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-53",
+  "kategori": "Teknik",
+  "soru": "Harici antenler daima tercih edilir, çünkü:",
+  "siklar": [
+   "Daha az harmonik üretirler",
+   "Yayılımları daha azdır",
+   "Yayılımları daha çoktur",
+   "Daha geniş bandlı çalışırlar"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-54",
+  "kategori": "Teknik",
+  "soru": "Mili (m) kısaltması aşağıdakilerden hangisine eş değerdedir?",
+  "siklar": [
+   "1000000",
+   "10",
+   "1/1000",
+   "1000"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-55",
+  "kategori": "Teknik",
+  "soru": "Bir tümleşik devre:",
+  "siklar": [
+   "Pasif bir elemandır",
+   "Bir kondansatör takımıdır",
+   "Birçok aktif ve pasif elemanın birleşmesinden oluşur",
+   "Tek bir aktif elemandır"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-56",
+  "kategori": "Teknik",
+  "soru": "Bir CW vericisinin çıkış gücü 100 watt'tır. Bu değer aşağıdakilerden hangisine eşittir?",
+  "siklar": [
+   "10 dBW",
+   "20 dBW",
+   "22 dBW",
+   "26 dBW"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-57",
+  "kategori": "Teknik",
+  "soru": "Verici çıkışına bağlanmış bir koaksiyel kablonun diğer ucu açık devre olursa, bu noktadaki voltaj:",
+  "siklar": [
+   "Yüksek bir değere çıkabilir",
+   "Daima sıfır olur",
+   "Verici çıkışına eşit olur",
+   "Doğru akıma döner"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-58",
+  "kategori": "Teknik",
+  "soru": "QUAD antenin bir kenarı:",
+  "siklar": [
+   "Çeyrek dalgadır",
+   "Yarım dalgadır",
+   "5/8 dalgadır",
+   "Tam dalgadır"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-59",
+  "kategori": "Teknik",
+  "soru": "10 Mhz'de yayın yapan bir telsiz verici anteninin boyu λ / 4 (çeyrek) dalga boyuna göre kaç cm olması gerekir?",
+  "siklar": [
+   "30 cm",
+   "300 cm",
+   "250 cm",
+   "750 cm"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-60",
+  "kategori": "Teknik",
+  "soru": "Bir osiloskop' un dikey (Y) girişi neyi gösterir?",
+  "siklar": [
+   "Voltaj",
+   "Kapasite",
+   "Reaktans",
+   "Zaman"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-61",
+  "kategori": "Teknik",
+  "soru": "Bir amatör telsizcinin cihazı, kendisinin ve komşusunun telefonunu enterfere etmektedir. Her iki telefonda aynı model olduğuna göre, enterferansın oluşma sebebi en yüksek olasılıkla aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Elektrik şebeke hatlarının RF taşıması",
+   "Direk telefon cihazının içyapısı ve telefon kablajı",
+   "Vericinin lokal osilatörü",
+   "Vericinin AGC'sinin ayarsız olması"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-62",
+  "kategori": "Teknik",
+  "soru": "4700 ohm' luk bir direncin toleransı %10'dur. Direncin gerçek değeri aşağıdaki sınırların hangisinin içindedir?",
+  "siklar": [
+   "4230 – 5170 ohm",
+   "4653 – 4747 ohm",
+   "4230 – 4747 ohm",
+   "4653 – 5170 ohm"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-65",
+  "kategori": "Teknik",
+  "soru": "Bir vericinin çıkış empedansı 50 ohmdur. En yüksek güç aktarımı için yük direnci ne olmalıdır?",
+  "siklar": [
+   "50 ohm",
+   "75 ohm",
+   "100 ohm",
+   "150 ohm"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-66",
+  "kategori": "Teknik",
+  "soru": "1mH lik bir bobin, 1uF lık bir kondansatör ile paralel bağlanmıştır. Devrenin rezonans frekansı nedir?",
+  "siklar": [
+   "0.5033 Khz",
+   "0.5033 Mhz",
+   "5.033 Khz",
+   "5.033 Mhz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-67",
+  "kategori": "Teknik",
+  "soru": "3.73 Mhz deki bir vericinin ikinci harmoniği nedir?",
+  "siklar": [
+   "1.865 Mhz",
+   "7.46 Mhz",
+   "10.19 Mhz",
+   "Hiçbiri"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-68",
+  "kategori": "Teknik",
+  "soru": "SSB yayınlarını elde etmek için kullanılan metod hangisidir?",
+  "siklar": [
+   "Faz kaydırma metodu.",
+   "Filtre metodu.",
+   "a ve b nin ikiside kullanılır.",
+   "a ve b nin hiçbiri kullanılmaz."
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-69",
+  "kategori": "Teknik",
+  "soru": "300 ohm'luk bir verici antenini alıcımıza 75 ohm değerinde bir koaksiyel kablo ile bağlamak istiyoruz. Araya konulması gereken balun'un sargı oranı ne olmalıdır?",
+  "siklar": [
+   "1:1",
+   "1:2",
+   "1:4",
+   "1:16"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-70",
+  "kategori": "Teknik",
+  "soru": "12,5 V luk bir besleme kaynağı, çıkış gücü 90 Watt olan bir güç amplifikatörüne bağlanmıştır. Besleme kaynağından 16 A çekilmektedir. Bu amplifikatörün verimi nedir?",
+  "siklar": [
+   "%45",
+   "%55",
+   "%100",
+   "%222 2H 2H 2H A B"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-72",
+  "kategori": "Teknik",
+  "soru": "Üç farklı değerde kondansatör paralel bağlandığında toplam kapasite ne olur?",
+  "siklar": [
+   "En yüksek değerli kapasiteden daha büyük.",
+   "Üçünün aritmetiksel ortalaması.",
+   "En düşük değerli kapasiteden daha küçük.",
+   "En yüksek ve düşük kapasiteli kondansatörler arasında herhangi bir değer."
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-74",
+  "kategori": "Teknik",
+  "soru": "10 uF lık iki kondansatör 10V, 1 Khz lik bir besleme kaynağına paralel bağlanmıştır. Akım ve gerilim arasındaki faz farkı ne kadardır?",
+  "siklar": [
+   "0 derece",
+   "45 derece",
+   "60 derece",
+   "90 derece"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-78",
+  "kategori": "Teknik",
+  "soru": "Aşağıdaki modülasyon çeşitlerinden hangisi genlik modülasyonu değildir?",
+  "siklar": [
+   "Seri modülasyon",
+   "Transformatör modülasyonu",
+   "Şok modülasyonu",
+   "Reaktans modülasyonu"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-80",
+  "kategori": "Teknik",
+  "soru": "Yarım dalga dipol antenin fiziki uzunluğu 81 m. olduğuna göre vericinin yayın frekansı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "672 Khz",
+   "1.8 Mhz",
+   "879 Khz",
+   "760 Khz"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-85",
+  "kategori": "Teknik",
+  "soru": "Bir kondansatörün değeri yalıtkan maddenin dielektrik sabiti ile hesaplanır. Mikanın dielektrik sabiti 6, kâğıdın ise 2 dir. Mika ve kâğıt dielektrikli kondansatörler hangi değerler bölgesinde kullanılır?",
+  "siklar": [
+   "0.001 - 1 F",
+   "0.001 - 1 μF",
+   "0.001 - 1 pF",
+   "0.001 - 1 nF"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-86",
+  "kategori": "Teknik",
+  "soru": "5 Khz'lik bir giriş verilen frekans çoğaltıcıdan 60 Khz'lik bir çıkış istenirse, aşağıdaki katlardan hangisine ihtiyaç duyulur?",
+  "siklar": [
+   "2 frekans ikileyici ve 1 üçleyici",
+   "2 frekans dörtleyici",
+   "1 frekans dörtleyici ve 1 ikileyici",
+   "1 frekans dörtleyici"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-87",
+  "kategori": "Teknik",
+  "soru": "İyonosferde, yaz aylarında en düşük iyonizasyon derecesine sahip tabaka aşağıdakilerden hangisidir?",
+  "siklar": [
+   "F2 tabakası",
+   "F1 tabakası",
+   "E tabakası",
+   "D tabakası"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-91",
+  "kategori": "Teknik",
+  "soru": "Hangi tip antenler dörtlü, kısa dalga ve çanaktır?",
+  "siklar": [
+   "1985'ten sonra icat edilen antenler",
+   "Döngü antenler",
+   "Yönlü veya yönlendirilmiş antenler",
+   "Amatör telsiz istasyonları için izin verilmeyen antenler"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-92",
+  "kategori": "Teknik",
+  "soru": "VHF II bandında (88-108 Mhz) yayın yapabilmek veya dinlemek için kullanılacak olan bir dipol antenin fiziki uzunluğu nedir? ( f= 98 Mhz alınız)",
+  "siklar": [
+   "145,4 cm",
+   "160,9 cm",
+   "170,9 cm",
+   "106,9 cm"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-93",
+  "kategori": "Teknik",
+  "soru": "Taşıyıcı frekansı 7 Mhz olan bir AM istasyon yayınında ses frekansının 7 Khz olması durumunda, yan bant frekanslarının değerlerini hesaplayınız?",
+  "siklar": [
+   "7207 – 7193 Khz",
+   "7707 – 7693 Khz",
+   "7507 – 7493 Khz",
+   "7007 – 6993 Khz"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-94",
+  "kategori": "Teknik",
+  "soru": "3000 Khz üzerinden yayın yapan bir istasyon, ara frekansı 350 Khz olan bir alıcıda hayal olarak duyulmaktadır. Dinlenmesi istenen istasyonunun frekansı aşağıdakilerden hangisidir?",
+  "siklar": [
+   "3450 Khz",
+   "3700 Khz",
+   "2300 Khz",
+   "3350 Khz"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-95",
+  "kategori": "Teknik",
+  "soru": "Bir telsiz alıcısının seçiciliği:",
+  "siklar": [
+   "Ayarlandığı frekansın dışındaki frekanslarda alış kabiliyetidir.",
+   "Ayarlandığı frekansın dışındaki frekansları almama kabiliyetidir.",
+   "Isıya karşı duyarlılığıdır.",
+   "Çarpmaya karşı duyarlılığıdır."
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-100",
+  "kategori": "Teknik",
+  "soru": "Bir SWR ölçerdeki hangi değer, anten ve besleme hattı arasında mükemmel bir empedans uyumunu gösterir?",
+  "siklar": [
+   "1'e 2",
+   "3'e 1",
+   "1'e 1",
+   "1'e 10"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-101",
+  "kategori": "Teknik",
+  "soru": "Gündüz ve gece HF bandında çalışırken frekans seçiminde genel olarak aşağıdakilerden hangisine uyulur?",
+  "siklar": [
+   "Gece alçak, gündüz yüksek frekans kullanılır",
+   "Gece yüksek, gündüz alçak frekans kullanılır",
+   "Gece, gündüz frekansının yarısı kullanılır",
+   "Gündüz, gece frekansının yarısı kullanılır"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-102",
+  "kategori": "Teknik",
+  "soru": "Taşıyıcı dalganın frekansı bir ses frekans sinyalinin genliğine bağlı olarak değişirse bu modülasyon:",
+  "siklar": [
+   "Genlik modülasyonudur",
+   "Frekans modülasyonudur",
+   "Pals modülasyonudur",
+   "Diversite modülasyonudur"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-104",
+  "kategori": "Teknik",
+  "soru": "Üç elemanlı Yagi anteninde bulunan elemanların, en uzundan en kısaya göre sıralanış şekli aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Yansıtıcı, Dipol, Yönlendirici",
+   "Dipol, Yansıtıcı, Yönlendirici",
+   "Yönlendirici, Dipol, Yansıtıcı",
+   "Yansıtıcı, Yönlendirici, Dipol"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-107",
+  "kategori": "Teknik",
+  "soru": "Aşağıdakilerden hangisi doğrudur?",
+  "siklar": [
+   "FM'de taşıyıcı frekans modüle eden sinyalin frekansından büyüktür",
+   "FM'de çıkış katı lineer olmalıdır",
+   "Modüle eden sinyalin genliğine göre taşıyıcı frekansı değişiyorsa genlik modülasyonudur",
+   "FM'de modüle eden sinyalin frekansı taşıyıcı frekansından büyük olmak zorundadır"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-108",
+  "kategori": "Teknik",
+  "soru": "0.2 H endüktansa sahip olan bir şok bobininin 100 Hz'deki reaktansı yaklaşık olarak kaçtır?",
+  "siklar": [
+   "1.250 ohm",
+   "400 ohm",
+   "125 ohm",
+   "40 ohm"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-110",
+  "kategori": "Teknik",
+  "soru": "0.1 H'lik bir bobinin tel direnci 10 ohm'dur. 50 Hz'de bu bobinin eşdeğer empedansı nedir?",
+  "siklar": [
+   "32.97 ohm",
+   "3297 ohm",
+   "1000 ohm",
+   "10 ohm"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-111",
+  "kategori": "Teknik",
+  "soru": "Dengeli modülatör çıkışında: (SSB vericide)",
+  "siklar": [
+   "Tam taşıyıcı ve iki yan band vardır",
+   "Tam taşıyıcı ve tek yan band vardır",
+   "Bastırılmış taşıyıcı ve iki yan band vardır",
+   "Taşıyıcı yoktur ve tek yan band vardır"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-117",
+  "kategori": "Teknik",
+  "soru": "Radyo ufku ne demektir?",
+  "siklar": [
+   "İki nokta arasındaki radyo sinyallerinin yerin eğimi tarafından bloklandığı nokta",
+   "Yerden yatay olarak monte edilmiş antene kadar olan mesafe",
+   "Anten kulenizin tabanında dururken görebileceğiniz en uzak nokta",
+   "Yer yüzeyinde iki nokta arasındaki en kısa mesafe"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-118",
+  "kategori": "Teknik",
+  "soru": "15 pf'lık kondansatör ile oluşturulan seri rezonans devresinde frekans 28.2 Mhz'e ayarlanmıştır. L sabit olmak üzere rezonans frekansını 14.100 Mhz'e indirmek için mevcut kondansatöre kaç pf'lık kondansatör, ne şekilde bağlanmalıdır?",
+  "siklar": [
+   "45 pf, seri",
+   "45 pf, paralel",
+   "60 pf, seri",
+   "60 pf, paralel"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-120",
+  "kategori": "Teknik",
+  "soru": "λ /2 dipol antenin fiziksel boyu, hesaplanan elektriksel dalga boyundan yaklaşık % 5 daha küçüktür. Bunun sebebi aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Uzayı yüksek dielektrik sabitindendir.",
+   "Antenin empedansının rezistif olması içindir.",
+   "Atmosferin oksijen içermesindendir.",
+   "Hattaki yayınım hızı uzaydaki yayınım hızından düşüktür."
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-121",
+  "kategori": "Teknik",
+  "soru": "Merkezden beslemeli yarım dalga dipol antenin empedansı kaç Ω'dur?",
+  "siklar": [
+   "37 Ω",
+   "50 Ω",
+   "73 Ω",
+   "300 Ω + - 140 V 20ohm 4ohm 5ohm 18 A"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-123",
+  "kategori": "Teknik",
+  "soru": "Bir vericinin çıkış gücü 100 Watt'tır. Bu vericiye; kazancı 11 dB olan bir anten, 1dB kaybı olan koaksiyel kablo ile bağlandığında anten çıkış gücü (ERP) kaç watt'tır?",
+  "siklar": [
+   "11 W",
+   "1,1 W",
+   "1000 W",
+   "2000 W"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-127",
+  "kategori": "Teknik",
+  "soru": "VHF ve UHF radyo sinyalleri hangi tür radyasyondur?",
+  "siklar": [
+   "Gama radyasyonu",
+   "İyonlaştırıcı radyasyon",
+   "Alfa radyasyonu",
+   "İyonlaştırıcı olmayan radyasyon"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-128",
+  "kategori": "Teknik",
+  "soru": "Siz iletim yapıyorken birisi kaza ile anteninize dokunursa ne olabilir?",
+  "siklar": [
+   "Antene dokunmak televizyon karışımına neden olabilir",
+   "Ağrılı bir RF yanık yarası alabilirler",
+   "Ne söylediğinizi duyabilirler",
+   "Hiçbiri L C X 22ohm X 10ohm R 5ohm"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-130",
+  "kategori": "Teknik",
+  "soru": "Gece boyunca iyonosferde kaç f tabakası bulunur?",
+  "siklar": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-131",
+  "kategori": "Teknik",
+  "soru": "Bir amplifikatör devresinin girişindeki sinyal değeri 500 mW, çıkışındaki sinyal değeri 50 W ise bu devrenin güç kazancı kaç dB' dir?",
+  "siklar": [
+   "0,5 dB",
+   "5 dB",
+   "20 dB",
+   "100 dB"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-132",
+  "kategori": "Teknik",
+  "soru": "Bir bobinin değeri 100 mH'dir. Bu bobin 220V gerilim altında 50 Hz'lik bir frekansta ne kadar Reaktans gösterir. (π=3)",
+  "siklar": [
+   "10 ohm",
+   "20 ohm",
+   "30 ohm",
+   "50 ohm + f + L if 1 R1 R2 R3 C1"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-134",
+  "kategori": "Teknik",
+  "soru": "Aşağıdakilerden hangisi bir Genlik Modülasyonlu (AM) verici katlarından değildir?",
+  "siklar": [
+   "Osilatör katı",
+   "Modülatör katı",
+   "RF Amp. katı",
+   "Linear Amp. Katı"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-136",
+  "kategori": "Teknik",
+  "soru": "Zener diyodun kullanılmasının ana amacı nedir?",
+  "siklar": [
+   "RF deteksiyonu",
+   "Kazanç elde etme",
+   "Gürültüyü azaltma",
+   "Sabit gerilim elde etme"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-137",
+  "kategori": "Teknik",
+  "soru": "Varaktör diyot ne tip diyottur?",
+  "siklar": [
+   "Değişken voltaj değerleri ile kapasite değerini değiştiren diyottur.",
+   "Voltaj regülatör devrelerinde kullanılır.",
+   "Osilatör akımı kararlığını sağlamak için kullanılır.",
+   "Üç yönlü olup kontrol devrelerinde kullanılır."
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-138",
+  "kategori": "Teknik",
+  "soru": "Silisyumdan yapılmış bir transistör devresinde \"Beyz-Emiter\" gerilim değeri nedir?",
+  "siklar": [
+   "0.2 V",
+   "0.7 V",
+   "0.5 V",
+   "1 V"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-139",
+  "kategori": "Teknik",
+  "soru": "Aşağıdakilerden hangileri transistörün elemanlarıdır? I- Emiter II- Gate III- Kollektör IV- Konnektör V- Beyz VI- Osilatör",
+  "siklar": [
+   "I-III-V",
+   "I-II-IV",
+   "II-VI",
+   "II-III-V"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-140",
+  "kategori": "Teknik",
+  "soru": "Elektronik devrelerde \"Phase Locked Loop\" (PLL) devresi hangi amaçla kullanılır?",
+  "siklar": [
+   "Dengeli modülatör",
+   "Frekans sentezleme",
+   "Faz sınırlayıcı",
+   "Demodülatör"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-144",
+  "kategori": "Teknik",
+  "soru": "Maksimum 10 Amp. ölçebilen bir Ampermetre ile 50 Amp. akım ölçülmek isteniyor. Ampermetrenin iç direnci 20 ohm olduğuna göre yapılması gereken işlem nedir?",
+  "siklar": [
+   "10 Ω luk direnç seri bağlanır.",
+   "10 Ω luk direnç paralel bağlanır.",
+   "15 Ω luk direnç seri bağlanır.",
+   "5 Ω luk direnç paralel bağlanır."
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-145",
+  "kategori": "Teknik",
+  "soru": "Ara frekans (IF) değeri 10.5Mhz olan bir süperheterodin alıcı 20-27 Mhz bandında çalışmaktadır. Bu cihazın osilatör frekans aralığı nedir?",
+  "siklar": [
+   "30.5 – 37.5 Mhz",
+   "20.5 – 27.5 Mhz",
+   "41 – 48 Mhz",
+   "20 – 27 Mhz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-146",
+  "kategori": "Teknik",
+  "soru": "Kapasitif diyotların kapasite değeri hangi parametreye göre değişir?",
+  "siklar": [
+   "Gerilim",
+   "Akım",
+   "Frekans",
+   "Güç"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-147",
+  "kategori": "Teknik",
+  "soru": "Bir radyo dalgasının dalga boyunun frekansı ile nasıl bir ilişkisi vardır?",
+  "siklar": [
+   "Frekans arttıkça dalga boyu uzar",
+   "Frekans arttıkça dalga boyu kısalır",
+   "Frekans ile dalga boyu arasında ilişki yoktur",
+   "Dalga boyu, sinyalin bant genişliğine bağlıdır"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-148",
+  "kategori": "Teknik",
+  "soru": "Frekansı metre olarak dalga boyuna çeviren formül aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Metre olarak dalga boyu, 300'le çarpılmış Hertz birimindeki frekansa eşittir",
+   "Metre olarak dalga boyu, Hertz birimindeki frekansın 300'e bölünmesine eşittir",
+   "Metre olarak dalga boyu, Megahertz birimindeki frekansın 300'e bölünmesine eşittir",
+   "Metre olarak dalga boyu, 300'ün Megahertz birimindeki frekansa bölünmesine eşittir"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-149",
+  "kategori": "Teknik",
+  "soru": "Alternatif bir akımı, düşük voltajlı doğru bir akıma dönüştürmek için hangi cihaz kullanılır?",
+  "siklar": [
+   "İnverter",
+   "Kompresör",
+   "Güç kaynağı",
+   "Demodulator"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-150",
+  "kategori": "Teknik",
+  "soru": "Her bataryanın aynı fiziksel büyüklüğe sahip olduğunu farz ederek, bir el telsizi ile birlikte kullanıldığında aşağıda listelenmiş batarya tiplerinden hangisi en uzun ömrü sağlar?",
+  "siklar": [
+   "Kurşun - asit",
+   "Alkalin",
+   "Nikel-kadmiyum",
+   "Lityum-iyon"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-151",
+  "kategori": "Teknik",
+  "soru": "Bir bataryadan mümkün olan en fazla enerjiyi elde etmenin en iyi yolu aşağıdakilerden hangisidir?",
+  "siklar": [
+   "Bataryadan mümkün olan en hızlı biçimde akım çekmek",
+   "Bataryadan gereken en düşük oranda akım çekmek",
+   "Batarya ½ şarj seviyesine ulaştığında, kutupları değiştirmek",
+   "Bataryayı mümkün olduğunca sık şarj etmek"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-152",
+  "kategori": "Teknik",
+  "soru": "Aşağıdaki ölçme birimlerinden hangisi RF radyasyonuna maruz kalmayı ölçmek için kullanılır?",
+  "siklar": [
+   "Santimetre kare başına milivatt",
+   "Metre kare başına megaohm",
+   "Foot (ayak) başına mikrofarad",
+   "Saniye başına megahertz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-153",
+  "kategori": "Teknik",
+  "soru": "2 ohm' luk bir rezistansın içinden 0.5 amperlik bir akım geçerse, voltaj değeri ne olur?",
+  "siklar": [
+   "1 volt",
+   "0.25 volt",
+   "2.5 volt",
+   "1.5 volt"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-154",
+  "kategori": "Teknik",
+  "soru": "10 ohm' luk bir rezistansın içinden 2 amperlik bir akım geçerse, voltaj değeri ne olur?",
+  "siklar": [
+   "20 volt",
+   "0.2 volt",
+   "12 volt",
+   "8 volt"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-155",
+  "kategori": "Teknik",
+  "soru": "100 ohm' luk bir rezistansın uçlarındaki gerilim 200 V olduğuna göre, rezistansın içinden geçen akım nedir?",
+  "siklar": [
+   "20.000 amper",
+   "0.5 amper",
+   "2 amper",
+   "100 amper"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-156",
+  "kategori": "Teknik",
+  "soru": "24 ohm' luk bir rezistansın uçlarındaki gerilim 240 V olduğuna göre, rezistansın içinden geçen akım nedir?",
+  "siklar": [
+   "24.000 amper",
+   "0.1 amper",
+   "10 amper",
+   "216 amper"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-157",
+  "kategori": "Teknik",
+  "soru": "Bir DC devresindeki elektrik gücünü ölçmek için hangi formül kullanılır?",
+  "siklar": [
+   "Güç (P), voltajın (E) akım (I) ile çarpımına eşittir",
+   "Güç (P), voltajın (E) akıma (I) bölünmesine eşittir",
+   "Güç (P), voltajdan (E) akımın (I) çıkarılmasına eşittir",
+   "Güç (P), voltaja (E) akımın (I) eklenmesine eşittir"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-158",
+  "kategori": "Teknik",
+  "soru": "13.8 DC volt' luk bir voltaj ve 10 amperlik bir akım ne kadarlık bir güç anlamına gelir?",
+  "siklar": [
+   "138 watt",
+   "0.7 watt",
+   "23.8 watt",
+   "3.8 watt"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-159",
+  "kategori": "Teknik",
+  "soru": "Voltajın 120 volt DC ve akımın 2.5 amper olduğu bir devrede ne kadarlık bir güç kullanılmıştır?",
+  "siklar": [
+   "1440 watt",
+   "300 watt",
+   "48 watt",
+   "30 watt"
+  ],
+  "cevap": 1
+ },
+ {
+  "id": "teknik-160",
+  "kategori": "Teknik",
+  "soru": "Gönderim yaparken, vericiniz tarafından kaç watt çekildiğini nasıl belirlersiniz?",
+  "siklar": [
+   "DC voltajını ölçün ve bunu 60 Hz'e bölün",
+   "Elektrik fişindeki sigortayı, hangi büyüklükte olduğunu görmek için kontrol edin",
+   "Vericideki AC voltajını ölçün ve gönderim yaptığınızda çekilen akımla çarpın",
+   "Vericideki DC voltajını ölçün ve gönderim yaptığınızda çekilen akımla çarpın"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-161",
+  "kategori": "Teknik",
+  "soru": "Kaç mili amper, 1.5 ampere eşittir?",
+  "siklar": [
+   "15 miliamper",
+   "150 miliamper",
+   "1500 miliamper",
+   "15000 miliamper"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-162",
+  "kategori": "Teknik",
+  "soru": "1.500.000 Hertz'de salınan bir telsiz sinyalinin frekansını belirlemenin bir diğer yolu nedir?",
+  "siklar": [
+   "1500 Khz",
+   "1500 Mhz",
+   "15 Ghz",
+   "150 Khz"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-163",
+  "kategori": "Teknik",
+  "soru": "Genel anlamıyla, duran dalga oranı (SWR) nedir?",
+  "siklar": [
+   "Bir gücün bir vericiyle ne kadar iyi eşleştiğinin ölçümüdür",
+   "Bir besleme hattında yüksek empedansın alçak empedansa oranıdır",
+   "Verici etkinlik oranı",
+   "İstasyon yer bağlantınızın kalitesinin bir göstergesidir"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-164",
+  "kategori": "Teknik",
+  "soru": "Bir mikrovolt kaç volttur?",
+  "siklar": [
+   "Bir volt'un milyonda biri",
+   "1 milyon volt",
+   "1000 kilovat",
+   "Bir volt'un binde biri"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-165",
+  "kategori": "Teknik",
+  "soru": "Yönlendirilmiş anten nedir?",
+  "siklar": [
+   "Metal profillerden yapılmış bir anten",
+   "Tüm yönlerde eşit derecede gönderen ve alan bir anten",
+   "Bir yöndeki sinyallere odaklanmış bir anten",
+   "Alınan sinyallerin fazını tersine çeviren bir anten"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-166",
+  "kategori": "Teknik",
+  "soru": "Gürültülü bir bölgede, sinyalleri almanıza yardımcı olması için sıradan bir hoparlör yerine ne kullanabilirsiniz?",
+  "siklar": [
+   "Bir video ekranı",
+   "Bir alçak geçitli süzgeç",
+   "Bir kulaklık seti",
+   "Bir mikrofon vinci"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-167",
+  "kategori": "Teknik",
+  "soru": "Haberleşme teçhizatı için ayarlı bir güç kaynağı kullanmanın sebebi nedir?",
+  "siklar": [
+   "Teçhizatı voltaj dalgalanmalarından korumak",
+   "Aşırı akımdan korumak",
+   "Sigorta veya devre kesicisi gücü ayarlar",
+   "Ayarlı kaynaklar daha ucuzdur"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-168",
+  "kategori": "Teknik",
+  "soru": "Parazit yayınları azaltmak için filtre nereye yerleştirilmelidir?",
+  "siklar": [
+   "Vericiye",
+   "Alıcıya",
+   "Güç kaynağı istasyonuna",
+   "Mikrofona"
+  ],
+  "cevap": 0
+ },
+ {
+  "id": "teknik-169",
+  "kategori": "Teknik",
+  "soru": "Yarım dalgalı çift kutup antenin fiziksel boyutu çalışma frekansıyla nasıl değişir?",
+  "siklar": [
+   "Frekans arttığında daha uzun olur",
+   "Daha fazla güç işlemek zorunda olduğundan daha büyük yapılmalıdır",
+   "Frekans arttığında daha kısa olur",
+   "Frekans azaldığında daha kısa olur"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-170",
+  "kategori": "Teknik",
+  "soru": "Hangi yayım türü en dar band genişliğine sahiptir?",
+  "siklar": [
+   "FM ses",
+   "SSB ses",
+   "CW",
+   "Yavaş taramalı TV"
+  ],
+  "cevap": 2
+ },
+ {
+  "id": "teknik-171",
+  "kategori": "Teknik",
+  "soru": "Tek yan bantlı ses sinyalinin yaklaşık bant genişliği nedir?",
+  "siklar": [
+   "1 Khz",
+   "2 Khz",
+   "3 ve 6 Khz arası",
+   "2 ve 3 Khz arası"
+  ],
+  "cevap": 3
+ },
+ {
+  "id": "teknik-172",
+  "kategori": "Teknik",
+  "soru": "Mobil olarak çalıştırıldığında iyi bir verim sunan ve kolayca kurulup kaldırılabilen anten türü hangisidir?",
+  "siklar": [
+   "Mikrodalga anten",
+   "Dörtlü anten",
+   "Yürüyen dalga anteni",
+   "Mıknatıslı dikey anten"
+  ],
+  "cevap": 3
+ }
+]

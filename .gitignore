@@ -1,0 +1,11 @@
+# Geliştirme araçlarının dosyaları (sitenin parçası değil)
+.claude/
+.impeccable/
+
+# Eski yedek kopyalar
+_yedek/
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store

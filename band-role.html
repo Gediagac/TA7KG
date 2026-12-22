@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Türkiye amatör telsiz band planı: hangi sınıf hangi bantta çalışabilir.">
+  <title>Band Planı & Röleler | Amatör Telsiz Rehberi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-baslik">
+    <div class="kapsayici baslik-ic">
+      <a class="logo" href="index.html">
+        <span class="logo-rozet">TA7KG</span>
+        <span>Amatör Telsiz Rehberi</span>
+      </a>
+      <nav aria-label="Ana gezinme menüsü" class="nav-cubuk">
+        <ul id="anaMenu" class="menu-listesi">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="lisans.html">Lisans Rehberi</a></li>
+          <li><a href="band-role.html" class="aktif" aria-current="page">Band Planı & Röleler</a></li>
+          <li><a href="sinav.html">Sınav Çalışma</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button id="temaBtn" class="ikon-buton" type="button" aria-label="Karanlık veya aydınlık temayı değiştir">Koyu Tema</button>
+        <button id="menuBtn" class="ikon-buton menu-btn" type="button" aria-expanded="false" aria-controls="anaMenu" aria-label="Menüyü aç veya kapat">Menü</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kapsayici">
+    <section class="kart">
+      <span class="ust-etiket">Frekanslar</span>
+      <h1>Band Planı</h1>
+      <p class="yazi-meta">Bant adına, frekansa ya da sınıfa göre arayabilirsin.</p>
+
+      <div class="arac-cubugu">
+        <div class="form-alani">
+          <label for="bandArama">Ara</label>
+          <input type="text" id="bandArama" placeholder="örn: 40 m, 144, B">
+        </div>
+        <div class="form-alani">
+          <label for="bandTuru">Tür</label>
+          <select id="bandTuru">
+            <option value="hepsi">Hepsi</option>
+            <option value="HF">HF</option>
+            <option value="VHF">VHF</option>
+            <option value="UHF">UHF</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="tablo-sar">
+        <table>
+          <thead>
+            <tr>
+              <th>Bant</th>
+              <th>Frekans aralığı</th>
+              <th>Tür</th>
+              <th>Kullanabilen sınıf</th>
+            </tr>
+          </thead>
+          <!-- Satırlar script.js ile data/data.json'dan oluşturulur -->
+          <tbody id="bandTablosu"></tbody>
+        </table>
+      </div>
+      <p id="bandDurum" class="yazi-meta" role="status">Yükleniyor...</p>
+    </section>
+
+    <section class="kart">
+      <h2>Röleler</h2>
+      <p class="yazi-meta">Röle bilgileri data/data.json dosyasındaki "roleler" listesinden gelir.</p>
+      <!-- TODO: TRAC röle listesinden kendi bölgendeki röleleri data.json'a ekle -->
+      <div id="roleListesi" class="kart-izgara"></div>
+    </section>
+  </main>
+  <footer class="site-alt">
+    <div class="kapsayici alt-ic">
+      <p>2026 • Kerem Gediağaç (TA7KG) — CEN303 Web ve Mobil Programlama Final Projesi</p>
+      <p>Kaynaklar: KEGM, BTK teknik ölçütleri ve TRAC röle kayıtları (kullanmadan önce güncel listeleri kontrol edin).</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

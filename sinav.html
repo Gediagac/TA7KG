@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sınav Çalışma | TA7KG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- LOGO: buraya kendi logonu ekle -->
+      TA7KG
+    </div>
+    <button id="menu-btn">☰</button>
+    <nav id="menu">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="sinav.html">Sınav Çalışma</a>
+      <a href="videolar.html">Videolar</a>
+      <a href="projelerim.html">Projelerim</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="tema-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1) BAŞLANGIÇ EKRANI -->
+    <section id="baslangic-ekrani" class="sayfa-basligi">
+      <h1>Sınav Çalışma</h1>
+      <p>A-B sınıfı sınavına KEGM soru bankasından çalış.</p>
+
+      <div class="sinav-kutu">
+        <label for="konu-secimi">Ne çalışmak istiyorsun?</label>
+        <select id="konu-secimi">
+          <option value="deneme">Deneme Sınavı (50 karışık soru)</option>
+          <option value="İşletme">İşletme</option>
+          <option value="Düzenlemeler">Ulusal ve Uluslararası Düzenlemeler</option>
+          <option value="Teknik">Teknik</option>
+        </select>
+
+        <div id="adet-alani" hidden>
+          <label for="adet-secimi">Kaç soru?</label>
+          <select id="adet-secimi">
+            <option value="10">10 soru</option>
+            <option value="20" selected>20 soru</option>
+            <option value="50">50 soru</option>
+          </select>
+        </div>
+
+        <p id="en-iyi-puan" class="kucuk"></p>
+        <p id="yukleme-durumu">Sorular yükleniyor...</p>
+        <button id="basla-btn" class="btn" type="button" disabled>Başla</button>
+      </div>
+
+      <div class="sinav-kutu">
+        <h2>Gerçek Sınav</h2>
+        <p>50 soru · her soru 2 puan · 60 dakika · yanlış doğruyu götürmez</p>
+        <p><strong>75+</strong> puan A sınıfı · <strong>60–74</strong> puan B sınıfı</p>
+        <p id="banka-bilgisi" class="kucuk"></p>
+      </div>
+    </section>
+
+    <!-- 2) SORU EKRANI -->
+    <section id="soru-ekrani" hidden>
+      <div class="sinav-kutu">
+        <div class="soru-ust">
+          <span id="soru-sayaci" class="kucuk">Soru 1 / 50</span>
+          <span id="skor-metni">Doğru: 0 · Yanlış: 0</span>
+        </div>
+        <div class="ilerleme"><div id="ilerleme-cubugu" class="ilerleme-dolu"></div></div>
+
+        <p id="soru-kategori" class="kucuk"></p>
+        <h2 id="soru-metni" class="soru-metni"></h2>
+
+        <!-- Şıklar sinav.js ile createElement kullanılarak eklenir -->
+        <div id="siklar" class="sik-listesi"></div>
+
+        <p id="geri-bildirim" class="geri-bildirim"></p>
+        <div class="q-butonlar">
+          <button id="bitir-btn" class="btn btn-ikincil" type="button">Sınavı Bitir</button>
+          <button id="sonraki-btn" class="btn" type="button" disabled>Sonraki Soru</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) SONUÇ EKRANI -->
+    <section id="sonuc-ekrani" hidden>
+      <div class="sinav-kutu">
+        <h2 id="sonuc-baslik"></h2>
+        <p id="sonuc-puan" class="sonuc-puan"></p>
+        <p id="sonuc-aciklama"></p>
+        <button id="tekrar-btn" class="btn" type="button">Yeniden Başla</button>
+      </div>
+
+      <div class="sinav-kutu" id="yanlislar-kutusu" hidden>
+        <h3>Yanlış yaptığın sorular</h3>
+        <ol id="yanlis-listesi" class="yanlis-listesi"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TA7KG · CEN303 Final Projesi</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/sinav.js"></script>
+</body>
+</html>

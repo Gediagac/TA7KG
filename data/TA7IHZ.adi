@@ -1,0 +1,12 @@
+TA7IHZ son 10 QSO (HRDLog'dan alindi)
+<adif_ver:5>3.1.4 <eoh>
+<station_callsign:6>TA7IHZ <call:6>HB9UQX <qso_date:8>20230303 <time_on:4>1839 <band:3>20M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:6>E71ACU <qso_date:8>20221107 <time_on:4>1920 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:5>SP2FI <qso_date:8>20221107 <time_on:4>1912 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:8>E7/9A2ZI <qso_date:8>20221028 <time_on:4>2052 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:8>E7/9A2ZI <qso_date:8>20221028 <time_on:4>2051 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:5>A71JK <qso_date:8>20220509 <time_on:4>1803 <band:3>20M <mode:3>SSB <rst_rcvd:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:5>UR0UC <qso_date:8>20201209 <time_on:4>1518 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:6>ON4SPG <qso_date:8>20201209 <time_on:4>1517 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:5>OM3FR <qso_date:8>20201209 <time_on:4>1517 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>
+<station_callsign:6>TA7IHZ <call:5>M0XAC <qso_date:8>20201128 <time_on:4>2048 <band:3>40M <mode:3>SSB <rst_rcvd:2>59 <rst_sent:2>59 <eor>

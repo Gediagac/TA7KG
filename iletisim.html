@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | TA7KG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- LOGO: buraya kendi logonu ekle -->
+      TA7KG
+    </div>
+    <button id="menu-btn">☰</button>
+    <nav id="menu">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="sinav.html">Sınav Çalışma</a>
+      <a href="videolar.html">Videolar</a>
+      <a href="projelerim.html">Projelerim</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="tema-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>İletişim</h1>
+      <p>Bana mesaj gönder, QSL kartı iste veya soru sor.</p>
+
+      <form id="form" novalidate>
+        <label for="ad">Ad Soyad</label>
+        <input type="text" id="ad" required minlength="3">
+        <small id="ad-hata" class="hata"></small>
+
+        <label for="eposta">E-posta</label>
+        <input type="email" id="eposta" required>
+        <small id="eposta-hata" class="hata"></small>
+
+        <label for="cagri">Çağrı İşaretin (varsa)</label>
+        <input type="text" id="cagri" placeholder="TA7KG">
+
+        <label for="mesaj">Mesaj</label>
+        <textarea id="mesaj" rows="5" required minlength="10"></textarea>
+        <small id="mesaj-hata" class="hata"></small>
+
+        <button type="submit" class="btn">Gönder</button>
+        <p id="sonuc"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TA7KG · CEN303 Final Projesi</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/iletisim.js"></script>
+</body>
+</html>

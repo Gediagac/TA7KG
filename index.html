@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TA7KG | Amatör Telsizcilik</title>
+  <meta name="description" content="TA7KG istasyonunun sitesi: amatör telsizcilik nedir, nasıl telsizci olunur ve canlı bant durumu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- LOGO: buraya kendi logonu ekle, örnek:
+           <img src="img/logo.png" alt="TA7KG istasyon logosu"> -->
+      TA7KG
+    </div>
+    <button id="menu-btn" type="button" aria-label="Menüyü aç veya kapat" aria-controls="menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="index.html" aria-current="page">Ana Sayfa</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="sinav.html">Sınav Çalışma</a>
+      <a href="videolar.html">Videolar</a>
+      <a href="projelerim.html">Projelerim</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="tema-btn" type="button" aria-label="Koyu veya açık temaya geç">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <!-- FOTOĞRAF: buraya istasyonunun / antenin fotoğrafını ekle, örnek:
+           <img src="img/istasyon.jpg" alt="TA7KG telsiz istasyonu"> -->
+      <h1>Amatör Telsizcilik</h1>
+      <p>İnternet ve baz istasyonu olmadan, kendi istasyonunla dünyayla bağlantı kur.</p>
+    </section>
+
+    <section class="metin">
+      <h2>Ben Kimim?</h2>
+      <p>Ben Kerem Gediağaç. Recep Tayyip Erdoğan Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. 12 yaşımda TA7IHZ çağrı işaretiyle amatör telsizciliğe başladım, şu an TA7KG çağrı işaretiyle bu işi sürdürüyorum. Bu kapsamda birçok çalışma yaptım; bunlardan bazıları:</p>
+      <ul class="calismalar">
+        <li><a href="https://www.youtube.com/watch?v=jmqWO5K1yNA" target="_blank" rel="noopener noreferrer">TC7C özel çağrı işaretiyle TA7OM, TA7MHZ ve ekip arkadaşlarımla birlikte CQ World Wide SSB 2018 yarışmasına katıldım ve Asya 1.'si olduk.</a></li>
+        <li><a href="projelerim.html">Karagöl Rölesi başta olmak üzere birçok amatör telsiz projesinde aktif olarak rol aldım.</a></li>
+        <li><a href="https://www.youtube.com/watch?v=_hstIeadOJM" target="_blank" rel="noopener noreferrer">CQ World Wide VHF Contest yarışmasında yer aldım ve Asya 1.'si, Dünya 3.'sü oldum.</a></li>
+        <li>Trabzon'un en yüksek yeri olarak kabul edilen Demirkapı Zirvesi'nde çevrim çalışması yaptım.</li>
+      </ul>
+    </section>
+
+    <section class="metin">
+      <h2>Amatör Telsizcilik Nedir?</h2>
+      <p>Amatör Radyo Servisi, bireylerin kendilerini haberleşme ve haberleşme elektroniğinde yetiştirmelerine yönelik gayri ticari, siyasi boyutu olmayan ve deneysel bir haberleşme servisidir.</p>
+    </section>
+
+    <section class="metin">
+      <h2>Amatör Telsizci Nasıl Olunur?</h2>
+      <p>12 yaşını dolduran herkes (18 yaş altında veli oluruyla), e-Devlet veya Kıyı Emniyeti Genel Müdürlüğü (KEGM) üzerinden A/B ya da C sınıfı sınavına başvurabilir. Teknik, işletim ve düzenlemeleri kapsayan sınavda başarılı olan adaylar, gerekli işlemlerin ardından çağrı işaretini seçip belgesini teslim aldığında telsizci olur.</p>
+      <a href="rehber.html" class="btn">Rehbere Git</a>
+    </section>
+
+    <section class="metin">
+      <h2>Akla Gelen Sorular</h2>
+      <div class="kartlar">
+        <article class="kart">
+          <h3>Neden “amatör”?</h3>
+          <p>“Amatör” ibaresi, bu haberleşme servisinin ticari (profesyonel) nitelik taşımadığının ve sadece merak, ilgi ve sevgi nedeniyle yapıldığının vurgusudur.</p>
+        </article>
+        <article class="kart">
+          <h3>Telefon varken ne gerek var?</h3>
+          <p>Şebeke ve internet altyapısı devre dışı kaldığında, amatör telsizcilik dışa bağımlı olmadan haberleşmeyi sürdürebilen bağımsız bir iletişim güvencesidir.</p>
+        </article>
+        <article class="kart">
+          <h3>Sadece afet zamanında mı?</h3>
+          <p>Afetlerdeki destek rolünün yanı sıra, yıl boyunca teknik araştırma, cihaz geliştirme ve uluslararası haberleşmeyi sürdüren kesintisiz bir uğraştır.</p>
+        </article>
+      </div>
+    </section>
+    <!-- Sağ sütun: Q kodu kartını main.js en başa ekler -->
+    <aside class="yan-sutun" aria-label="İstasyon bilgileri">
+      <div class="yan-kutu bant-durumu">
+        <h2>Bant Durumu</h2>
+        <p id="kp-kutusu" class="bant-deger" aria-live="polite">Yükleniyor...</p>
+        <p class="yan-not">NOAA gezegensel Kp indeksi</p>
+      </div>
+
+      <div class="yan-kutu qso-kutu">
+        <h2>TA7IHZ Son QSO'lar</h2>
+        <p id="qso-durum" class="yan-not" aria-live="polite">Yükleniyor...</p>
+        <ol id="qso-listesi" class="qso-listesi" hidden></ol>
+        <a class="yan-baglanti" href="https://www.qrz.com/db/TA7IHZ" target="_blank" rel="noopener noreferrer">QRZ.com'da TA7IHZ</a>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <p><strong>73 de TA7KG</strong></p>
+    <p>CEN303 Web ve Mobil Programlama final projesi, 2026</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/anasayfa.js"></script>
+  <script src="js/qso.js"></script>
+</body>
+</html>

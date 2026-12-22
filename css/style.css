@@ -1,0 +1,1083 @@
+/* ===== RENKLER (CSS değişkenleri) ===== */
+:root {
+  --arka: #f5f6fa;
+  --kutu: #ffffff;
+  --yazi: #1e2230;
+  --vurgu: #e85d04;
+  --cizgi: #dddddd;
+}
+
+/* Karanlık mod: JS body'ye "karanlik" sınıfını ekleyince renkler değişir */
+body.karanlik {
+  --arka: #12151f;
+  --kutu: #1d2130;
+  --yazi: #eeeeee;
+  --cizgi: #333a4d;
+}
+
+/* ===== GENEL ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  background: var(--arka);
+  color: var(--yazi);
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1, h2, h3, .logo {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 30px 0;
+}
+
+/* ===== HEADER VE MENÜ (Flexbox) ===== */
+body > header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: var(--kutu);
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.sayfa-basligi {
+  text-align: center;
+}
+
+.logo {
+  font-size: 24px;
+  color: var(--vurgu);
+}
+
+/* Telefonda menü gizli */
+nav {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 15px;
+}
+
+/* Hamburger butonuna basınca JS "acik" sınıfını ekler */
+nav.acik {
+  display: flex;
+}
+
+nav a {
+  color: var(--yazi);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background: var(--vurgu);
+  color: white;
+}
+
+#menu-btn,
+#tema-btn {
+  font-size: 20px;
+  background: none;
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+  padding: 5px 10px;
+  color: var(--yazi);
+  cursor: pointer;
+}
+
+/* ===== BUTON ===== */
+.btn {
+  display: inline-block;
+  background: var(--vurgu);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===== ANA SAYFA ===== */
+.hero h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.kucuk {
+  color: var(--vurgu);
+  font-weight: bold;
+}
+
+.kutu {
+  background: var(--kutu);
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+/* ===== KARTLAR (CSS Grid) ===== */
+.kartlar {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.kart {
+  background: var(--kutu);
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  padding: 15px;
+  transition: transform 0.2s;
+}
+
+.kart:hover {
+  transform: translateY(-5px);
+  border-color: var(--vurgu);
+}
+
+.kart h3 {
+  color: var(--vurgu);
+}
+
+/* ===== ARAMA ===== */
+.arama-alani {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ===== FORM ===== */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+  background: var(--kutu);
+  color: var(--yazi);
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.arama-alani input,
+.arama-alani select {
+  width: auto;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--vurgu);
+}
+
+.hata {
+  display: block;
+  color: red;
+}
+
+form .btn {
+  margin-top: 20px;
+}
+
+#sonuc {
+  color: green;
+  font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: var(--kutu);
+  border-top: 1px solid var(--cizgi);
+}
+
+/* ===== TABLET (600px ve üstü) ===== */
+@media (min-width: 600px) {
+  .kartlar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== MASAÜSTÜ (900px ve üstü) ===== */
+@media (min-width: 900px) {
+  .kartlar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #menu-btn {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    padding-top: 0;
+    align-items: center;
+  }
+}
+
+/* =========================================================
+   EKLENEN BÖLÜM — Rehber (lisans içeriği), Q kodu flashcard
+   ve Sınav Çalışma sayfası. Yukarıdaki kurallar değiştirilmedi.
+   ========================================================= */
+
+:root {
+  --yesil: #1f9d6b;
+  --yesil-acik: #e3f6ee;
+  --kirmizi: #d6334a;
+  --kirmizi-acik: #fde8eb;
+}
+
+body.karanlik {
+  --yesil-acik: #12372a;
+  --kirmizi-acik: #3d1820;
+}
+
+/* hidden niteliği her zaman gizlesin */
+[hidden] {
+  display: none !important;
+}
+
+/* ===== REHBER: LİSANS İÇERİĞİ ===== */
+.rehber-icerik {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.rehber-icerik ol li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.tablo-sar {
+  overflow-x: auto; /* telefonda tablo yana kayar */
+}
+
+table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  background: var(--kutu);
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid var(--cizgi);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--vurgu);
+  color: white;
+}
+
+/* ===== Q KODU FLASHCARD ===== */
+.flashcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 400px;
+  min-height: 180px;
+  margin: 15px auto;
+  padding: 20px;
+  border: 2px dashed var(--vurgu);
+  border-radius: 10px;
+  background: var(--kutu);
+  color: var(--yazi);
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.flashcard:hover {
+  transform: scale(1.03);
+}
+
+.flashcard.cevrildi {
+  border-style: solid;
+  background: var(--yesil-acik);
+}
+
+.q-etiket {
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.q-kod {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 40px;
+  color: var(--vurgu);
+}
+
+.q-anlam {
+  font-weight: bold;
+}
+
+.q-ipucu {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.q-butonlar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-ikincil {
+  background: none;
+  border: 2px solid var(--vurgu);
+  color: var(--vurgu);
+}
+
+/* ===== SINAV ÇALIŞMA ===== */
+.sinav-kutu {
+  max-width: 700px;
+  margin: 20px auto 0;
+  padding: 20px;
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  background: var(--kutu);
+  text-align: left;
+}
+
+.sinav-kutu label:first-child {
+  margin-top: 0;
+}
+
+.sinav-kutu > .btn {
+  margin-top: 10px;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.soru-ust {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ilerleme {
+  height: 8px;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: var(--arka);
+  overflow: hidden;
+}
+
+.ilerleme-dolu {
+  width: 0;
+  height: 100%;
+  background: var(--vurgu);
+  transition: width 0.4s;
+}
+
+.soru-metni {
+  font-size: 20px;
+}
+
+.sik-listesi {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sik {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid var(--cizgi);
+  border-radius: 8px;
+  background: var(--kutu);
+  color: var(--yazi);
+  font-family: inherit;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.sik:hover:not(:disabled) {
+  border-color: var(--vurgu);
+}
+
+.sik.dogru {
+  border-color: var(--yesil);
+  background: var(--yesil-acik);
+}
+
+.sik.yanlis {
+  border-color: var(--kirmizi);
+  background: var(--kirmizi-acik);
+}
+
+.geri-bildirim {
+  min-height: 24px;
+  font-weight: bold;
+}
+
+.basarili {
+  color: var(--yesil);
+  font-weight: bold;
+}
+
+.hatali {
+  color: var(--kirmizi);
+}
+
+.sonuc-puan {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 44px;
+  color: var(--vurgu);
+  margin: 10px 0;
+}
+
+.yanlis-listesi li {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--cizgi);
+}
+
+/* =========================================================
+   EKLENEN BÖLÜM 2 — Sağ üstteki Q kodu kartı, ana sayfadaki
+   çalışmalar listesi ve Videolar sayfası
+   ========================================================= */
+
+/* ===== Q KODU KARTI (main.js oluşturur) ===== */
+.q-kutu {
+  max-width: 320px;
+  margin: 20px auto 0;
+  padding: 15px;
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  background: var(--kutu);
+  text-align: center;
+}
+
+.q-kutu h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.q-kart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 15px;
+  border: 2px dashed var(--vurgu);
+  border-radius: 8px;
+  background: var(--arka);
+  color: var(--yazi);
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.q-kart:hover {
+  transform: scale(1.03);
+}
+
+.q-kart.cevrildi {
+  border-style: solid;
+  background: var(--yesil-acik);
+}
+
+.q-kart .q-kod {
+  font-size: 32px;
+}
+
+.q-kutu .btn {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+/* ===== ANA SAYFA: ÇALIŞMALAR LİSTESİ ===== */
+.calismalar {
+  max-width: 700px;
+  margin: 15px auto 0;
+  padding-left: 20px;
+  text-align: left;
+}
+
+.calismalar li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.calismalar a {
+  color: var(--yazi);
+  text-decoration-color: var(--vurgu);
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+
+.calismalar a:hover {
+  color: var(--vurgu);
+}
+
+/* ===== VİDEOLAR SAYFASI: SEKMELER ===== */
+.sekmeler {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.sekme {
+  padding: 8px 16px;
+  border: 2px solid var(--vurgu);
+  border-radius: 999px;
+  background: none;
+  color: var(--vurgu);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sekme:hover,
+.sekme.aktif {
+  background: var(--vurgu);
+  color: white;
+}
+
+.video-listesi {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.video-kart {
+  padding: 12px;
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  background: var(--kutu);
+  text-align: left;
+}
+
+.video-kart iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 6px;
+}
+
+.video-kart h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+}
+
+@media (min-width: 600px) {
+  .video-listesi {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Masaüstünde Q kartı sağ üstte durur, içerik solda kalır */
+@media (min-width: 900px) {
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    column-gap: 30px;
+    max-width: 1200px;
+  }
+
+  main > * {
+    grid-column: 1;
+  }
+
+  .q-kutu {
+    grid-column: 2;
+    grid-row: 1 / span 20;
+    align-self: start;
+    position: sticky;
+    top: 20px;
+    margin-top: 30px;
+  }
+}
+
+/* =========================================================
+   EKLENEN BÖLÜM 3 — Son rötuş: okunabilirlik, klavye odağı,
+   kontrast ve ana sayfa düzeni. Satır numaraları README ile
+   uyumlu kalsın diye tüm eklemeler en sonda.
+   ========================================================= */
+
+:root {
+  --vurgu-koyu: #c2410c; /* beyaz yazı için 4.5:1 üstü kontrast */
+  --soluk: #5a6072;
+  --vurgu-yazi: #c2410c; /* küçük turuncu yazı için */
+}
+
+body.karanlik {
+  --soluk: #a3a9b8;
+  --vurgu-yazi: #fb923c;
+}
+
+body {
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--vurgu);
+  color: white;
+}
+
+/* Klavyeyle gezenler için görünür odak halkası */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--vurgu);
+  outline-offset: 3px;
+}
+
+/* Beyaz yazılı turuncu yüzeyler koyu tonla okunur */
+.btn:not(.btn-ikincil),
+nav a:hover,
+th {
+  background: var(--vurgu-koyu);
+}
+
+nav a[aria-current="page"] {
+  color: var(--vurgu-yazi);
+}
+
+nav a[aria-current="page"]:hover {
+  color: white;
+}
+
+/* ===== ANA SAYFA: HERO ===== */
+.hero {
+  padding: 48px 0 32px;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: clamp(36px, 6vw, 52px);
+  letter-spacing: -0.02em;
+}
+
+.hero > p {
+  max-width: 46ch;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+/* ===== ANA SAYFA: METİN BÖLÜMLERİ (ortalı) ===== */
+.metin {
+  padding: 36px 0;
+}
+
+.metin + .metin {
+  border-top: 1px solid var(--cizgi);
+}
+
+.metin h2 {
+  margin: 0 0 14px;
+  font-size: 26px;
+}
+
+.metin > p,
+.metin > ul {
+  max-width: 68ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.metin > p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.metin .calismalar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.metin .calismalar li {
+  margin: 0;
+}
+
+.metin .btn {
+  margin-top: 4px;
+}
+
+.metin .kartlar {
+  margin-top: 0;
+  gap: 16px;
+}
+
+.metin .kart {
+  padding: 20px;
+}
+
+/* Kartlar tıklanmıyor; tıklanabilir gibi kalkmasınlar */
+.metin .kart:hover {
+  transform: none;
+  border-color: var(--cizgi);
+}
+
+.metin .kart h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.metin .kart p {
+  margin: 0;
+}
+
+/* ===== ANA SAYFA: SAĞ SÜTUN (Q kodu, bant durumu, QSO'lar) ===== */
+.yan-sutun {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 420px;
+  margin: 8px auto 0;
+}
+
+.yan-sutun .q-kutu,
+.yan-kutu {
+  position: static;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  background: var(--kutu);
+  text-align: center;
+}
+
+.yan-kutu h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.yan-kutu p {
+  margin: 0;
+}
+
+.yan-not {
+  font-size: 13px;
+  color: var(--soluk);
+}
+
+.yan-kutu .bant-deger {
+  margin-bottom: 6px;
+  font-size: 17px;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.qso-listesi {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.qso-listesi li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 8px;
+  padding: 8px 0;
+  border-top: 1px solid var(--cizgi);
+  line-height: 1.35;
+}
+
+.qso-cagri {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: bold;
+  color: var(--vurgu-yazi);
+}
+
+.qso-bant {
+  font-size: 14px;
+  text-align: right;
+}
+
+.qso-tarih {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  color: var(--soluk);
+  font-variant-numeric: tabular-nums;
+}
+
+.yan-baglanti {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--vurgu-yazi);
+  text-underline-offset: 3px;
+}
+
+/* Masaüstünde sağ sütun başlıkla aynı hizadan başlar */
+@media (min-width: 900px) {
+  main > .yan-sutun {
+    grid-column: 2;
+    grid-row: 1 / span 20;
+    align-self: start;
+    max-width: none;
+    margin: 60px 0 0;
+  }
+}
+
+/* =========================================================
+   EKLENEN BÖLÜM 4 — Projelerim sayfası
+   ========================================================= */
+
+:root {
+  --yesil-yazi: #157a52;
+}
+
+body.karanlik {
+  --yesil-yazi: #6fd3a6;
+}
+
+.proje {
+  padding: 40px 0;
+  border-top: 1px solid var(--cizgi);
+  text-align: left;
+}
+
+.proje > p,
+.proje > .madde-listesi {
+  max-width: 70ch;
+}
+
+.proje h2 {
+  margin: 0 0 12px;
+  font-size: 28px;
+}
+
+.proje h3 {
+  margin: 32px 0 10px;
+  font-size: 18px;
+}
+
+.etiketler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.etiket {
+  padding: 3px 10px;
+  border: 1px solid var(--cizgi);
+  border-radius: 999px;
+  background: var(--kutu);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.etiket-durum {
+  border-color: var(--yesil);
+  background: var(--yesil-acik);
+  color: var(--yesil-yazi);
+}
+
+.etiket-prototip {
+  border-color: var(--vurgu);
+  color: var(--vurgu-yazi);
+}
+
+.madde-listesi {
+  padding-left: 20px;
+}
+
+.madde-listesi li {
+  margin-bottom: 6px;
+}
+
+.madde-listesi li::marker {
+  color: var(--vurgu);
+}
+
+/* ===== KARAGÖL HARİTASI ===== */
+.harita-not {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--soluk);
+}
+
+.harita {
+  position: relative;
+  z-index: 0; /* Leaflet katmanları menünün üstüne çıkmasın */
+  height: 460px;
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  background: var(--kutu);
+  overflow: hidden;
+}
+
+.harita-hata {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  color: var(--soluk);
+}
+
+.leaflet-container {
+  font-family: "Manrope", sans-serif;
+}
+
+.il-etiketi {
+  padding: 2px 7px;
+  border: none;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1e2230;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.role-etiketi {
+  background: var(--vurgu-koyu);
+  color: #ffffff;
+}
+
+.leaflet-tooltip-bottom.role-etiketi::before {
+  border-bottom-color: var(--vurgu-koyu);
+}
+
+.il-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.il-listesi li {
+  padding: 8px 12px;
+  border: 1px solid var(--cizgi);
+  border-radius: 8px;
+  background: var(--kutu);
+  font-weight: bold;
+}
+
+.kaynaklar {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--soluk);
+}
+
+.kaynaklar a {
+  color: var(--vurgu-yazi);
+  text-underline-offset: 3px;
+}
+
+/* Telefonda Q kodu kartı proje içeriğinin altına iner */
+@media (max-width: 899px) {
+  main:has(> .proje) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  main:has(> .proje) > .q-kutu {
+    order: 1;
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .harita {
+    height: 380px;
+  }
+}
+
+/* Masaüstünde Q kartı başlıkla aynı hizada */
+@media (min-width: 900px) {
+  main:has(> .proje) > .q-kutu {
+    margin-top: 60px;
+  }
+}

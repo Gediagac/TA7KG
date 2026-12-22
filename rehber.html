@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rehber | TA7KG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- LOGO: buraya kendi logonu ekle -->
+      TA7KG
+    </div>
+    <button id="menu-btn">☰</button>
+    <nav id="menu">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="sinav.html">Sınav Çalışma</a>
+      <a href="videolar.html">Videolar</a>
+      <a href="projelerim.html">Projelerim</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="tema-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sayfa-basligi">
+      <h1>Amatör Telsizcilik Rehberi</h1>
+      <p>Amatör telsizcilik hakkında temel bilgiler.</p>
+    </section>
+    <section class="sayfa-basligi">
+      <h2>Amatör Telsiz Lisansı Nasıl Alınır?</h2>
+      <p>Amatör Radyo Servisi, bireylerin kendilerini haberleşme ve haberleşme elektroniğinde yetiştirmelerine yönelik gayri ticari , siyasi boyutu olmayan ve deneysel bir haberleşme servisidir.</p>
+    </section>
+
+    <!-- ===== lisans.html'den alınan içerik ===== -->
+    <section class="rehber-icerik">
+      <p class="kucuk">Kıyı Emniyeti Genel Müdürlüğü (KEGM) 2026 sınav ve belge kuralları özeti</p>
+
+      <!-- FOTOĞRAF: buraya kendi görselini ekle, örnek:
+           <img src="img/lisans-belgesi.svg" alt="A, B ve C sınıfı çağrı işareti ön eklerini gösteren örnek amatör telsizcilik belgesi"> -->
+
+      <h2>Sınav ve Belge Alma Adımları</h2>
+      <ol>
+        <li><strong>e-Devlet / KEGM ön başvurusu:</strong> Sınav tarihinden en az 10 iş günü önce <em>A/B sınıfı</em> veya <em>C sınıfı</em> grubunu seçerek başvuru yapın.</li>
+        <li><strong>Sınav harcı ödemesi:</strong> Bilgilendirme SMS'i geldikten sonra sınav ücretini MEB ödeme sayfasından yatırın. (2026 ücretleri: öğrenci ve engelli 510 TL, diğer adaylar 1.022 TL.)</li>
+        <li><strong>Sınav girişi:</strong> Sınav çoktan seçmeli 50 sorudan oluşur; her soru 2 puandır ve yanlış cevaplar doğruyu götürmez. Süre 60 dakikadır.</li>
+        <li><strong>Belge ücreti ve çağrı işareti:</strong> Sınavı geçince belge ücretini ödeyerek (2026: öğrenci ve engelli 638 TL, diğer adaylar 1.276 TL) e-çağrı işareti ekranından çağrı işaretinizi seçin.</li>
+        <li><strong>Yayına başlama:</strong> Fiziksel kart postayla gelene kadar PDF belgenizi indirerek yasal şekilde yayına başlayabilirsiniz.</li>
+      </ol>
+
+      <h2>A, B ve C Sınıfı Belge Karşılaştırması</h2>
+      <p>
+        Sınavda <strong>A/B grubuna</strong> giren adaylardan 75 ve üzeri puan alanlar A sınıfı,
+        60–74 puan arası alanlar B sınıfı belge alır. Doğrudan <strong>C sınıfını</strong> seçenler
+        ise kendi soru grubundan en az 60 puan alarak C sınıfı belge alabilir.
+      </p>
+
+      <div class="tablo-sar">
+        <table>
+          <thead>
+            <tr>
+              <th>Özellik</th>
+              <th>A Sınıfı</th>
+              <th>B Sınıfı</th>
+              <th>C Sınıfı</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Sınav puanı</strong></td>
+              <td>En az 75 puan</td>
+              <td>60 – 74 puan</td>
+              <td>En az 60 puan (C grubu)</td>
+            </tr>
+            <tr>
+              <td><strong>Çağrı işareti</strong></td>
+              <td>TA ile başlar</td>
+              <td>TB ile başlar</td>
+              <td>TB ile başlar (son ek C, P, T veya W ile)</td>
+            </tr>
+            <tr>
+              <td><strong>VHF / UHF bantları</strong></td>
+              <td>Tüm amatör bantlar</td>
+              <td>50–52, 144–146, 430–440, 1240–1300 MHz</td>
+              <td>Yalnızca 144–146 ve 430–440 MHz</td>
+            </tr>
+            <tr>
+              <td><strong>HF bantları</strong></td>
+              <td>Tüm HF bantları</td>
+              <td>Sadece el yapımı cihazla 7.000–7.100 ve 28.000–29.700 kHz</td>
+              <td>Yok</td>
+            </tr>
+            <tr>
+              <td><strong>Maks. çıkış gücü</strong></td>
+              <td>Banda göre değişir (ör. 14 MHz'de 75 W / 400 W PEP)</td>
+              <td>VHF/UHF'de banda göre; HF'de en fazla 5 W</td>
+              <td>En fazla 5 W</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="kucuk">Not: Güncel sınav tarihleri ve ücretler için her zaman <a href="https://www.kiyiemniyeti.gov.tr" target="_blank" rel="noopener noreferrer">KEGM resmî sitesini</a> kontrol edin.</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 TA7KG · CEN303 Final Projesi</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

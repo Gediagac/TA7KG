@@ -1,0 +1,17 @@
+[
+  { "baslik": "QRM", "aciklama": "İnsan kaynaklı parazit var.", "kategori": "Q kodu" },
+  { "baslik": "QRN", "aciklama": "Doğal parazit (yıldırım, gürültü) var.", "kategori": "Q kodu" },
+  { "baslik": "QRP", "aciklama": "Düşük güçle yayın.", "kategori": "Q kodu" },
+  { "baslik": "QRT", "aciklama": "Yayını kapatıyorum.", "kategori": "Q kodu" },
+  { "baslik": "QRZ", "aciklama": "Beni kim çağırıyor?", "kategori": "Q kodu" },
+  { "baslik": "QSL", "aciklama": "Alındı, onaylıyorum.", "kategori": "Q kodu" },
+  { "baslik": "QSO", "aciklama": "İki istasyon arasındaki görüşme.", "kategori": "Q kodu" },
+  { "baslik": "QSY", "aciklama": "Başka frekansa geçelim.", "kategori": "Q kodu" },
+  { "baslik": "QTH", "aciklama": "Konumum / bulunduğum yer.", "kategori": "Q kodu" },
+  { "baslik": "80m", "aciklama": "3.500 – 3.800 MHz · Akşam yurt içi bağlantılar", "kategori": "Bant" },
+  { "baslik": "40m", "aciklama": "7.000 – 7.200 MHz · En popüler HF bandı", "kategori": "Bant" },
+  { "baslik": "20m", "aciklama": "14.000 – 14.350 MHz · Gündüz uzak bağlantılar", "kategori": "Bant" },
+  { "baslik": "10m", "aciklama": "28.000 – 29.700 MHz · Güneş aktivitesine bağlı", "kategori": "Bant" },
+  { "baslik": "2m", "aciklama": "144.000 – 146.000 MHz · Röleler, APRS, el telsizleri", "kategori": "Bant" },
+  { "baslik": "70cm", "aciklama": "430.000 – 440.000 MHz · Röleler, uydu", "kategori": "Bant" }
+]
